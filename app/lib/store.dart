@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -88,10 +89,19 @@ class Attempt {
 }
 
 class GameResult {
-  const GameResult({this.stop, required this.errors, required this.activeMs, required this.at});
+  const GameResult({
+    this.stop,
+    this.stage,
+    required this.errors,
+    required this.activeMs,
+    required this.at,
+  });
 
   /// Dünyadaki durak ("orman-v1/kelime"); serbest oyunda null.
   final String? stop;
+
+  /// Oynanan aşama; aşamasız oyunlarda ve eski kayıtlarda null.
+  final int? stage;
   final int errors, activeMs;
   final DateTime at;
 
@@ -105,6 +115,7 @@ class GameResult {
 
   Map<String, dynamic> toJson() => {
     'stop': stop,
+    'stage': stage,
     'errors': errors,
     'activeMs': activeMs,
     'at': at.toIso8601String(),
@@ -112,6 +123,7 @@ class GameResult {
 
   factory GameResult.fromJson(Map<String, dynamic> j) => GameResult(
     stop: j['stop'],
+    stage: j['stage'],
     errors: j['errors'],
     activeMs: j['activeMs'],
     at: DateTime.parse(j['at']),
@@ -201,10 +213,10 @@ class Store extends ChangeNotifier {
     return AttentionGame.values.reduce((a, b) => last(b) < last(a) ? b : a);
   }
 
-  /// En çok iki hatayla biten oyun aşamayı yükseltir, fazlası düşürür.
+  /// Tamamlanan aşama bir sonrakini açar; eski bir aşamayı tekrarlamak ilerletmez.
   int stageOf(AttentionGame game) => games
       .where((g) => g.attention == game)
-      .fold(1, (s, g) => (s + (g.stars >= 2 ? 1 : -1)).clamp(1, AttentionGame.maxStage));
+      .fold(1, (s, g) => max(s, (g.stage ?? s) + 1).clamp(1, AttentionGame.maxStage));
 
   /// Hız çalışmasında iki yöntem dönüşümlü gelir.
   Drill get nextDrill =>

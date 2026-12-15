@@ -395,21 +395,60 @@ void main() {
     expect(store.games.length, 1);
   });
 
-  test('aşama başarıyla yükselir, çok hatayla düşer; oyunlar dönüşümlü gelir', () {
-    GameResult result(AttentionGame g, int errors) =>
-        GameResult(stop: g.name, errors: errors, activeMs: 1, at: DateTime.now());
+  test('süre okunur yazılır', () {
+    expect(durationText(200), '1 saniye');
+    expect(durationText(42400), '42 saniye');
+    expect(durationText(59700), '1 dakika');
+    expect(durationText(65000), '1 dakika 5 saniye');
+  });
+
+  testWidgets('oyun bitince süre görünür ve sonraki aşamaya geçilir', (tester) async {
+    stillWorld(tester);
+    store.ageBand = 1;
+    await store.save();
+    await tester.pumpWidget(const OdakOkurApp());
+    await tapText(tester, 'Oyunlar');
+    await tapText(tester, 'Sayı tablosu');
+    Future<void> play() async {
+      final count = find.byType(GameCell).evaluate().length;
+      for (var n = 1; n <= count; n++) {
+        await tester.ensureVisible(find.byKey(ValueKey('sayi-$n')));
+        await tester.tap(find.byKey(ValueKey('sayi-$n')));
+        await tester.pumpAndSettle();
+      }
+    }
+
+    await play();
+    expect(find.textContaining('Süren:'), findsOneWidget);
+    await tapText(tester, 'Sonraki aşama: 2');
+    expect(find.text('Aşama 2'), findsOneWidget);
+    expect(find.text('Hata: 0'), findsOneWidget);
+    await play();
+    expect([for (final g in store.games) g.stage], [1, 2]);
+    expect(store.stageOf(AttentionGame.sayi), 3);
+    // Tekrar, aynı aşamayı açar ve ilerletmez.
+    await tapText(tester, 'Tekrar oyna');
+    expect(find.text('Aşama 2'), findsOneWidget);
+    await play();
+    expect(find.text('Aşama 3 açıldı!'), findsNothing);
+    expect((await Store.load()).stageOf(AttentionGame.sayi), 3);
+  });
+
+  test('tamamlanan aşama sonrakini açar; oyunlar dönüşümlü gelir', () {
+    GameResult result(AttentionGame g, int? stage) =>
+        GameResult(stop: g.name, stage: stage, errors: 5, activeMs: 1, at: DateTime.now());
     store.games = [
-      for (final e in [0, 2, 3, 0]) result(AttentionGame.renk, e),
+      for (final s in [null, 2, 1, 1]) result(AttentionGame.renk, s),
     ];
     expect(store.stageOf(AttentionGame.renk), 3);
     expect(store.stageOf(AttentionGame.harf), 1);
-    store.games = [for (var i = 0; i < 9; i++) result(AttentionGame.renk, 0)];
+    store.games = [for (var i = 1; i <= 5; i++) result(AttentionGame.renk, i)];
     expect(store.stageOf(AttentionGame.renk), AttentionGame.maxStage);
     store.games = [];
     final seen = <AttentionGame>[];
     for (var i = 0; i < 10; i++) {
       seen.add(store.nextGame);
-      store.games.add(result(store.nextGame, 0));
+      store.games.add(result(store.nextGame, 1));
     }
     expect(seen, [...AttentionGame.values, ...AttentionGame.values]);
   });

@@ -94,6 +94,12 @@ class StarRow extends StatelessWidget {
   );
 }
 
+/// Okunur süre: "42 saniye", "1 dakika 5 saniye".
+String durationText(int ms) {
+  final s = max(1, (ms / 1000).round());
+  return [if (s >= 60) '${s ~/ 60} dakika', if (s % 60 > 0) '${s % 60} saniye'].join(' ');
+}
+
 /// Oyunların ortak çerçevesi: süre, duraklama, hata sayısı, kayıt ve sonuç.
 class ActivityScreen extends StatefulWidget {
   const ActivityScreen({
@@ -130,7 +136,7 @@ class ActivityControl extends State<ActivityScreen> {
   late ActiveTimer _timer;
   int _round = 0, _errors = 0, _streak = 0, _best = 0;
   double _progress = 0;
-  bool _touched = false, _done = false, _saving = false, _saved = false;
+  bool _touched = false, _done = false, _saving = false, _saved = false, _unlocked = false;
 
   /// Oyun başlarkenki aşama; oyun sürerken değişmez.
   late int stage = _stageNow;
@@ -174,29 +180,36 @@ class ActivityControl extends State<ActivityScreen> {
     }
   }
 
-  GameResult get _result =>
-      GameResult(stop: widget.stop, errors: _errors, activeMs: _timer.ms, at: DateTime.now());
+  GameResult get _result => GameResult(
+    stop: widget.stop,
+    stage: widget.game == null ? null : stage,
+    errors: _errors,
+    activeMs: _timer.ms,
+    at: DateTime.now(),
+  );
 
   Future<void> _save() async {
+    final before = _stageNow;
     setState(() => _saving = true);
     try {
       await store.addGame(_result);
       _saved = true;
+      _unlocked = _stageNow > before;
     } catch (_) {
       if (mounted) showSaveError(context);
     }
     if (mounted) setState(() => _saving = false);
   }
 
-  void _restart() {
+  void _restart(int next) {
     _timer.dispose();
     setState(() {
       _timer = ActiveTimer(() => setState(() {}));
       _round++;
       _errors = _streak = _best = 0;
       _progress = 0;
-      stage = _stageNow;
-      _touched = _done = _saved = false;
+      stage = next;
+      _touched = _done = _saved = _unlocked = false;
     });
   }
 
@@ -366,8 +379,11 @@ class ActivityControl extends State<ActivityScreen> {
         _errors == 0 ? 'Hiç hata yapmadın.' : '$_errors hata yaptın.',
         textAlign: TextAlign.center,
       ),
+      const SizedBox(height: 8),
+      // Yalnızca bilgi verir; yıldızı ve aşamayı etkilemez.
+      Text('Süren: ${durationText(_timer.ms)}', textAlign: TextAlign.center, style: t.titleMedium),
       if (_best >= 3) Text('En uzun doğru serin: $_best', textAlign: TextAlign.center),
-      if (_saved && _stageNow > stage) ...[
+      if (_unlocked) ...[
         const SizedBox(height: 24),
         PopIn(
           child: Text(
@@ -386,9 +402,21 @@ class ActivityControl extends State<ActivityScreen> {
       ],
       const SizedBox(height: 32),
       if (_saved) ...[
-        FilledButton(onPressed: () => Navigator.of(context).pop(), child: const Text('Tamam')),
+        if (widget.game != null && stage < AttentionGame.maxStage) ...[
+          FilledButton(
+            onPressed: () => _restart(stage + 1),
+            child: Text('Sonraki aşama: ${stage + 1}'),
+          ),
+          const SizedBox(height: 8),
+          OutlinedButton(
+            style: OutlinedButton.styleFrom(minimumSize: const Size(64, 52)),
+            onPressed: () => Navigator.of(context).pop(),
+            child: const Text('Tamam'),
+          ),
+        ] else
+          FilledButton(onPressed: () => Navigator.of(context).pop(), child: const Text('Tamam')),
         const SizedBox(height: 8),
-        TextButton(onPressed: _restart, child: const Text('Tekrar oyna')),
+        TextButton(onPressed: () => _restart(stage), child: const Text('Tekrar oyna')),
       ] else
         FilledButton(onPressed: _saving ? null : _save, child: const Text('Sonucu kaydet')),
     ];

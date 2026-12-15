@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import 'active_timer.dart';
 import 'motion.dart';
 import 'onboarding.dart';
+import 'palette.dart';
 import 'sounds.dart';
 import 'store.dart';
 
@@ -80,18 +81,22 @@ class StarRow extends StatelessWidget {
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
         for (var i = 0; i < 3; i++)
-          if (Icon(
-                i < stars ? Icons.star_rounded : Icons.star_outline_rounded,
-                size: size,
-                color: Theme.of(context).brightness == Brightness.light
-                    ? const Color(0xFFB45309)
-                    : const Color(0xFFFBBF24),
-              )
-              case final star)
+          if (_star(context, i < stars) case final star)
             pop ? PopIn(delay: i * 0.2, child: star) : star,
       ],
     ),
   );
+
+  Widget _star(BuildContext context, bool full) {
+    // Açık zeminde sarı tek başına seçilmez; kontur onu görünür kılar.
+    final light = Theme.of(context).brightness == Brightness.light;
+    return Stack(
+      children: [
+        if (full) Icon(Icons.star_rounded, size: size, color: sun),
+        Icon(Icons.star_outline_rounded, size: size, color: light ? petrol : sun),
+      ],
+    );
+  }
 }
 
 /// Okunur süre: "42 saniye", "1 dakika 5 saniye".
@@ -124,7 +129,7 @@ class ActivityScreen extends StatefulWidget {
   /// Aşaması olan dikkat oyunu; harita duraklarında null.
   final AttentionGame? game;
 
-  /// Ekranın ana rengi.
+  /// Ekran zemininin üstüne karışan renk.
   final Color? color;
   final Widget Function(ActivityControl) builder;
 
@@ -220,10 +225,11 @@ class ActivityControl extends State<ActivityScreen> {
     final theme = widget.color == null
         ? base
         : base.copyWith(
-            colorScheme: ColorScheme.fromSeed(
-              seedColor: widget.color!,
-              primary: base.brightness == Brightness.light ? widget.color : null,
-              brightness: base.brightness,
+            colorScheme: base.colorScheme.copyWith(
+              primaryContainer: Color.alphaBlend(
+                widget.color!.withValues(alpha: 0.35),
+                base.colorScheme.surface,
+              ),
             ),
           );
     return Theme(
@@ -351,12 +357,7 @@ class ActivityControl extends State<ActivityScreen> {
               if (_streak >= 3)
                 PopIn(
                   key: ValueKey(_streak),
-                  child: chip(
-                    Icons.bolt,
-                    'Seri: $_streak',
-                    back: const Color(0xFFFACC15),
-                    front: const Color(0xFF422006),
-                  ),
+                  child: chip(Icons.bolt, 'Seri: $_streak', back: sun, front: petrol),
                 ),
             ],
           ),

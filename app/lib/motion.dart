@@ -2,6 +2,8 @@ import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
+import 'palette.dart';
+
 /// Sürekli dönen 0–1 değeri; cihazda hareket azaltma açıksa sabit kalır.
 class Looping extends StatefulWidget {
   const Looping({super.key, required this.seconds, required this.builder});
@@ -120,13 +122,7 @@ class _ConfettiPainter extends CustomPainter {
   const _ConfettiPainter(this.t);
   final double t;
 
-  static const _colors = [
-    Color(0xFFF97316),
-    Color(0xFFFACC15),
-    Color(0xFF22C55E),
-    Color(0xFF3B82F6),
-    Color(0xFFEC4899),
-  ];
+  static const _colors = [sun, turquoise, Color(0xFFF97316), Color(0xFF7FD6C9), Color(0xFF3B6E80)];
 
   @override
   void paint(Canvas canvas, Size size) {

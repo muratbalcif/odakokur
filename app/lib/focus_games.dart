@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import 'activity.dart';
 import 'game.dart';
 import 'motion.dart';
+import 'palette.dart';
 import 'sounds.dart';
 
 /// Koyu zeminde birbirinden kolay ayrılan renkler.
@@ -96,10 +97,7 @@ class _ColorGameState extends State<ColorGame> {
           excludeSemantics: true,
           child: Container(
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 36),
-            decoration: BoxDecoration(
-              color: const Color(0xFF0F172A),
-              borderRadius: BorderRadius.circular(24),
-            ),
+            decoration: BoxDecoration(color: night, borderRadius: BorderRadius.circular(24)),
             child: PopIn(
               key: ValueKey(_i),
               child: FittedBox(

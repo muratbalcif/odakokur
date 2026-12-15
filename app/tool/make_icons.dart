@@ -6,6 +6,7 @@ import 'dart:ui';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:odakokur/friends.dart';
+import 'package:odakokur/palette.dart';
 
 /// Kitabın üstünden bakan tilki, 100×100'lük alanda.
 void _art(Canvas c) {
@@ -17,7 +18,7 @@ void _art(Canvas c) {
     ..quadraticBezierTo(50 + s * 18, 80 + grow, 50, 92 + grow)
     ..close();
   for (final s in const [-1.0, 1.0]) {
-    c.drawPath(page(s, 3), Paint()..color = const Color(0xFF0D9488));
+    c.drawPath(page(s, 3), Paint()..color = turquoise);
   }
   for (final s in const [-1.0, 1.0]) {
     c.drawPath(page(s, 0), Paint()..color = const Color(0xFFFFFFFF));
@@ -57,10 +58,7 @@ Future<void> _write(
     c.drawRRect(
       RRect.fromRectAndRadius(Offset.zero & Size.square(size), Radius.circular(size * corner)),
       Paint()
-        ..shader = Gradient.linear(Offset.zero, Offset(0, size), const [
-          Color(0xFF818CF8),
-          Color(0xFF4338CA),
-        ]),
+        ..shader = Gradient.linear(Offset.zero, Offset(0, size), const [Color(0xFF3B7F93), petrol]),
     );
   }
   c

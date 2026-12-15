@@ -7,6 +7,7 @@ import 'friends.dart';
 import 'game.dart';
 import 'games_tab.dart';
 import 'motion.dart';
+import 'palette.dart';
 import 'reading.dart';
 import 'scenes.dart';
 import 'store.dart';
@@ -275,11 +276,7 @@ class _RegionCard extends StatelessWidget {
               SizedBox(
                 height: 28,
                 child: CustomPaint(
-                  painter: _Path(
-                    _bends[k.index - 1],
-                    _bends[k.index],
-                    light ? const Color(0xFF78350F) : const Color(0xFFFDE68A),
-                  ),
+                  painter: _Path(_bends[k.index - 1], _bends[k.index], light ? petrol : sun),
                 ),
               ),
             Stack(

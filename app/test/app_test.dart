@@ -395,6 +395,34 @@ void main() {
     expect(store.games.length, 1);
   });
 
+  test('renkler okunur kontrastta', () {
+    double contrast(Color a, Color b) {
+      final (x, y) = (a.computeLuminance(), b.computeLuminance());
+      return (max(x, y) + 0.05) / (min(x, y) + 0.05);
+    }
+
+    for (final b in Brightness.values) {
+      final c = appTheme(b).colorScheme;
+      for (final (back, front) in [
+        (c.surface, c.onSurface),
+        (c.surface, c.primary),
+        (c.surfaceContainerLow, c.onSurface),
+        (c.surface, c.onSurfaceVariant),
+        (c.primary, c.onPrimary),
+        (c.primaryContainer, c.onSurface),
+        (c.secondaryContainer, c.onSecondaryContainer),
+        (c.tertiary, c.onTertiary),
+      ]) {
+        expect(contrast(back, front), greaterThanOrEqualTo(4.5), reason: '$b $back $front');
+      }
+    }
+    for (final g in games.values) {
+      for (final back in g.colors) {
+        expect(contrast(back, g.front), greaterThanOrEqualTo(4.5), reason: g.title);
+      }
+    }
+  });
+
   test('süre okunur yazılır', () {
     expect(durationText(200), '1 saniye');
     expect(durationText(42400), '42 saniye');

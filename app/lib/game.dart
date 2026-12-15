@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:material_ui/material_ui.dart';
 
 import 'activity.dart';
+import 'palette.dart';
 import 'texts.dart';
 
 /// Hedef harf ve ona benzeyen çeldiriciler.
@@ -97,7 +98,7 @@ class GameCell extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = Theme.of(context).colorScheme;
     final (back, front) = lit
-        ? (const Color(0xFFFACC15), const Color(0xFF422006))
+        ? (sun, petrol)
         : switch (hit) {
             null => (c.surfaceContainerLowest, c.onSurface),
             true => (c.primary, c.onPrimary),

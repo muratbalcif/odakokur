@@ -18,6 +18,7 @@ flutter test tool/make_icons.dart   # simgeleri ve açılış görsellerini yeni
 - `lib/world.dart`: öğrenme dünyası, bölgeler ve duraklar
 - `lib/scenes.dart`: bölge çizimleri
 - `lib/friends.dart`: yol arkadaşı karakterleri
+- `lib/palette.dart`: marka renkleri
 - `lib/motion.dart`: animasyon yardımcıları
 - `lib/focus_games.dart`: renk tuzağı, farklı olanı bul, ışık sırası
 - `lib/games_tab.dart`: Oyunlar sekmesi, oyun adları ve renkleri

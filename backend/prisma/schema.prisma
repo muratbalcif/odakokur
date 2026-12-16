@@ -1,0 +1,306 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum EmailCodeKind {
+  VERIFY
+  RESET
+}
+
+enum ProfileType {
+  SELF
+  CHILD
+}
+
+enum AgeBand {
+  AGE_6_8
+  AGE_9_12
+  AGE_13_17
+  AGE_18_PLUS
+}
+
+enum ConsentAction {
+  GRANTED
+  WITHDRAWN
+}
+
+enum ContentType {
+  READING
+}
+
+model User {
+  id              String        @id @default(uuid()) @db.Uuid
+  email           String        @unique
+  passwordHash    String?
+  firstName       String?
+  lastName        String?
+  emailVerifiedAt DateTime?     @db.Timestamptz(3)
+  createdAt       DateTime      @default(now()) @db.Timestamptz(3)
+  updatedAt       DateTime      @updatedAt @db.Timestamptz(3)
+  accounts        AuthAccount[]
+  sessions        AuthSession[]
+  codes           EmailCode[]
+  learners        Learner[]
+
+  @@map("users")
+}
+
+model AuthAccount {
+  id       String @id @default(uuid()) @db.Uuid
+  userId   String @db.Uuid
+  provider String
+  subject  String
+  user     User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, subject])
+  @@index([userId])
+  @@map("auth_accounts")
+}
+
+model AuthSession {
+  id              String    @id @default(uuid()) @db.Uuid
+  userId          String    @db.Uuid
+  refreshHash     String
+  /// Yanıtı yolda kaybolan yenilemeye kısa süre izin vermek için
+  previousHash    String?
+  rotatedAt       DateTime? @db.Timestamptz(3)
+  deviceName      String?
+  /// Son gerçek giriş; belirteç yenilemek bunu değiştirmez
+  authenticatedAt DateTime  @default(now()) @db.Timestamptz(3)
+  lastUsedAt      DateTime  @default(now()) @db.Timestamptz(3)
+  expiresAt       DateTime  @db.Timestamptz(3)
+  user            User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("auth_sessions")
+}
+
+model EmailCode {
+  userId    String        @db.Uuid
+  kind      EmailCodeKind
+  codeHash  String
+  attempts  Int           @default(0)
+  expiresAt DateTime      @db.Timestamptz(3)
+  user      User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, kind])
+  @@map("email_codes")
+}
+
+model Learner {
+  id               String             @id @default(uuid()) @db.Uuid
+  ownerUserId      String             @db.Uuid
+  profileType      ProfileType
+  /// Gerçek ad istenmez
+  nickname         String
+  /// Doğum tarihi yerine yaş bandı tutulur
+  ageBand          AgeBand
+  avatar           String?
+  goalMinutes      Int                @default(10)
+  /// Geçerli onayın metin sürümü; geri çekilince null
+  consentVersion   String?
+  createdAt        DateTime           @default(now()) @db.Timestamptz(3)
+  updatedAt        DateTime           @updatedAt @db.Timestamptz(3)
+  owner            User               @relation(fields: [ownerUserId], references: [id], onDelete: Cascade)
+  consents         Consent[]
+  readingSessions  ReadingSession[]
+  exerciseSessions ExerciseSession[]
+  learningProfile  LearningProfile?
+  learningPlans    LearningPlan[]
+  decisions        LearningDecision[]
+
+  @@index([ownerUserId])
+  @@map("learners")
+}
+
+model Consent {
+  id          String        @id @default(uuid()) @db.Uuid
+  learnerId   String        @db.Uuid
+  userId      String        @db.Uuid
+  textVersion String
+  action      ConsentAction
+  at          DateTime      @default(now()) @db.Timestamptz(3)
+  learner     Learner       @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+
+  @@index([learnerId, at])
+  @@map("consents")
+}
+
+model Content {
+  id       String           @id @default(uuid()) @db.Uuid
+  slug     String           @unique
+  type     ContentType
+  /// 1: 6–8, 2: 9–12, 3: 13 ve üstü
+  level    Int
+  ageMin   Int
+  ageMax   Int?
+  /// Öğrenme dünyasındaki bölge sırası; haritada yoksa null
+  region   Int?
+  versions ContentVersion[]
+
+  @@unique([level, region])
+  @@map("contents")
+}
+
+/// Yayımlanan sürüm değişmez; düzeltme yeni sürüm ister
+model ContentVersion {
+  id               String            @id @default(uuid()) @db.Uuid
+  contentId        String            @db.Uuid
+  version          Int
+  title            String
+  text             String
+  wordCount        Int
+  /// Kelime avı: kelime → anlam
+  words            Json
+  /// Sıraya koy: doğru sırasıyla cümleler
+  ordering         Json
+  publishedAt      DateTime?         @db.Timestamptz(3)
+  content          Content           @relation(fields: [contentId], references: [id])
+  questions        ContentQuestion[]
+  readingSessions  ReadingSession[]
+  exerciseSessions ExerciseSession[]
+
+  @@unique([contentId, version])
+  @@map("content_versions")
+}
+
+model ContentQuestion {
+  id               String         @id @default(uuid()) @db.Uuid
+  contentVersionId String         @db.Uuid
+  position         Int
+  prompt           String
+  options          String[]
+  answer           Int
+  contentVersion   ContentVersion @relation(fields: [contentVersionId], references: [id])
+
+  @@unique([contentVersionId, position])
+  @@map("content_questions")
+}
+
+model ReadingSession {
+  id                   String         @id @default(uuid()) @db.Uuid
+  learnerId            String         @db.Uuid
+  contentVersionId     String         @db.Uuid
+  idempotencyKey       String         @db.Uuid
+  startedAt            DateTime       @db.Timestamptz(3)
+  completedAt          DateTime       @db.Timestamptz(3)
+  activeMs             Int
+  /// Seçilen şıklar, soru sırasıyla
+  answers              Int[]
+  comprehensionCorrect Int
+  comprehensionTotal   Int
+  createdAt            DateTime       @default(now()) @db.Timestamptz(3)
+  learner              Learner        @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+  contentVersion       ContentVersion @relation(fields: [contentVersionId], references: [id])
+
+  @@unique([learnerId, idempotencyKey])
+  @@index([learnerId, completedAt])
+  @@map("reading_sessions")
+}
+
+model Exercise {
+  id       String            @id @default(uuid()) @db.Uuid
+  code     String            @unique
+  category String
+  title    String
+  versions ExerciseVersion[]
+
+  @@map("exercises")
+}
+
+model ExerciseVersion {
+  id         String            @id @default(uuid()) @db.Uuid
+  exerciseId String            @db.Uuid
+  version    Int
+  rules      Json
+  exercise   Exercise          @relation(fields: [exerciseId], references: [id])
+  sessions   ExerciseSession[]
+
+  @@unique([exerciseId, version])
+  @@map("exercise_versions")
+}
+
+model ExerciseSession {
+  id                String          @id @default(uuid()) @db.Uuid
+  learnerId         String          @db.Uuid
+  exerciseVersionId String          @db.Uuid
+  contentVersionId  String?         @db.Uuid
+  idempotencyKey    String          @db.Uuid
+  stage             Int?
+  errors            Int
+  activeMs          Int
+  startedAt         DateTime        @db.Timestamptz(3)
+  completedAt       DateTime        @db.Timestamptz(3)
+  createdAt         DateTime        @default(now()) @db.Timestamptz(3)
+  learner           Learner         @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+  exerciseVersion   ExerciseVersion @relation(fields: [exerciseVersionId], references: [id])
+  contentVersion    ContentVersion? @relation(fields: [contentVersionId], references: [id])
+
+  @@unique([learnerId, idempotencyKey])
+  @@index([learnerId, completedAt])
+  @@map("exercise_sessions")
+}
+
+/// Son değerlendirmenin sonucu; ham ölçümler oturum tablolarındadır
+model LearningProfile {
+  learnerId      String    @id @db.Uuid
+  /// Yaş düzeyine göre metin düzeyi farkı: 0 veya -1
+  levelOffset    Int       @default(0)
+  levelChangedAt DateTime? @db.Timestamptz(3)
+  rulesetVersion String
+  result         Json
+  evaluatedAt    DateTime  @db.Timestamptz(3)
+  learner        Learner   @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+
+  @@map("learning_profiles")
+}
+
+model LearningPlan {
+  id             String   @id @default(uuid()) @db.Uuid
+  learnerId      String   @db.Uuid
+  /// Türkiye saatine göre gün
+  day            String
+  rulesetVersion String
+  targetMinutes  Int
+  tasks          Json
+  messages       Json
+  createdAt      DateTime @default(now()) @db.Timestamptz(3)
+  learner        Learner  @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+
+  @@unique([learnerId, day])
+  @@map("learning_plans")
+}
+
+model LearningDecision {
+  id          String   @id @default(uuid()) @db.Uuid
+  learnerId   String   @db.Uuid
+  type        String
+  selected    String?
+  reason      String
+  ruleCode    String
+  ruleVersion String
+  /// Yalnızca özet değerler; cevap ve metin içermez
+  input       Json
+  createdAt   DateTime @default(now()) @db.Timestamptz(3)
+  learner     Learner  @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+
+  @@index([learnerId, createdAt])
+  @@map("learning_decisions")
+}
+
+/// Hesap silinince de kalır; bu yüzden ilişki ve kişisel veri içermez
+model AuditLog {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String?  @db.Uuid
+  action    String
+  subjectId String?  @db.Uuid
+  at        DateTime @default(now()) @db.Timestamptz(3)
+
+  @@index([userId, at])
+  @@map("audit_logs")
+}

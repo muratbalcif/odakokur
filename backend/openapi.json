@@ -1,0 +1,4372 @@
+{
+  "openapi": "3.0.0",
+  "paths": {
+    "/api/v1/auth/register": {
+      "post": {
+        "operationId": "identity_register",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegisterDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": ""
+          }
+        },
+        "summary": "Hesap açar ve e-postaya doğrulama kodu gönderir",
+        "tags": [
+          "auth"
+        ],
+        "security": []
+      }
+    },
+    "/api/v1/auth/resend-verification": {
+      "post": {
+        "operationId": "identity_resend",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EmailDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": ""
+          }
+        },
+        "summary": "Kodu yeniden gönderir; e-postanın kayıtlı olup olmadığını belli etmez",
+        "tags": [
+          "auth"
+        ],
+        "security": []
+      }
+    },
+    "/api/v1/auth/verify-email": {
+      "post": {
+        "operationId": "identity_verify",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/VerifyEmailDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/TokensDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "summary": "Kodu doğrular ve oturum açar",
+        "tags": [
+          "auth"
+        ],
+        "security": []
+      }
+    },
+    "/api/v1/auth/login": {
+      "post": {
+        "operationId": "identity_login",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/TokensDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "summary": "E-posta ve şifreyle giriş",
+        "tags": [
+          "auth"
+        ],
+        "security": []
+      }
+    },
+    "/api/v1/auth/google": {
+      "post": {
+        "operationId": "identity_google",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GoogleDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/TokensDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "summary": "Google ile giriş",
+        "tags": [
+          "auth"
+        ],
+        "security": []
+      }
+    },
+    "/api/v1/auth/apple": {
+      "post": {
+        "operationId": "identity_apple",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AppleDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/TokensDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "summary": "Apple ile giriş",
+        "tags": [
+          "auth"
+        ],
+        "security": []
+      }
+    },
+    "/api/v1/auth/refresh": {
+      "post": {
+        "operationId": "identity_refresh",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RefreshDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/TokensDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "summary": "Belirteçleri yeniler; eski yenileme belirteci geçersiz olur",
+        "tags": [
+          "auth"
+        ],
+        "security": []
+      }
+    },
+    "/api/v1/auth/forgot-password": {
+      "post": {
+        "operationId": "identity_forgot",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EmailDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": ""
+          }
+        },
+        "summary": "Sıfırlama kodu gönderir; e-postanın kayıtlı olup olmadığını belli etmez",
+        "tags": [
+          "auth"
+        ],
+        "security": []
+      }
+    },
+    "/api/v1/auth/reset-password": {
+      "post": {
+        "operationId": "identity_reset",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ResetPasswordDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": ""
+          }
+        },
+        "summary": "Yeni şifre koyar ve bütün oturumları kapatır",
+        "tags": [
+          "auth"
+        ],
+        "security": []
+      }
+    },
+    "/api/v1/auth/change-password": {
+      "post": {
+        "operationId": "identity_change",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ChangePasswordDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": ""
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Şifreyi değiştirir ve diğer oturumları kapatır",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/v1/auth/logout": {
+      "post": {
+        "operationId": "identity_logout",
+        "parameters": [],
+        "responses": {
+          "204": {
+            "description": ""
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Bu oturumu kapatır",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/v1/auth/sessions": {
+      "get": {
+        "operationId": "identity_sessions",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/SessionDto"
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Aktif oturumlar",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/v1/auth/sessions/{id}": {
+      "delete": {
+        "operationId": "identity_close",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": ""
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Seçilen oturumu kapatır",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/v1/users/me": {
+      "get": {
+        "operationId": "users_me",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/UserDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Hesap bilgileri",
+        "tags": [
+          "users"
+        ]
+      },
+      "patch": {
+        "operationId": "users_update",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateUserDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/UserDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Ad ve soyadı günceller",
+        "tags": [
+          "users"
+        ]
+      },
+      "delete": {
+        "operationId": "users_remove",
+        "parameters": [],
+        "responses": {
+          "204": {
+            "description": ""
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Hesabı ve bütün profilleri kalıcı siler; yeni giriş ister",
+        "tags": [
+          "users"
+        ]
+      }
+    },
+    "/api/v1/users/me/export": {
+      "get": {
+        "operationId": "users_export",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Hesaptaki bütün kişisel verileri verir; yeni giriş ister",
+        "tags": [
+          "users"
+        ]
+      }
+    },
+    "/api/v1/learners": {
+      "post": {
+        "operationId": "learners_create",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateLearnerDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/LearnerDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Profil açar; çocuk profilinde veli onayı aynı istekte verilir",
+        "tags": [
+          "learners"
+        ]
+      },
+      "get": {
+        "operationId": "learners_list",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/LearnerDto"
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Hesabın profilleri",
+        "tags": [
+          "learners"
+        ]
+      }
+    },
+    "/api/v1/learners/{id}": {
+      "get": {
+        "operationId": "learners_get",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/LearnerDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Tek profil",
+        "tags": [
+          "learners"
+        ]
+      },
+      "patch": {
+        "operationId": "learners_update",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateLearnerDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/LearnerDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Profili günceller",
+        "tags": [
+          "learners"
+        ]
+      },
+      "delete": {
+        "operationId": "learners_remove",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": ""
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Profili ve bütün kayıtlarını kalıcı siler; yeni giriş ister",
+        "tags": [
+          "learners"
+        ]
+      }
+    },
+    "/api/v1/learners/{id}/consents": {
+      "post": {
+        "operationId": "learners_consent",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConsentDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/LearnerDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Veli onayını verir veya geri çeker",
+        "tags": [
+          "learners"
+        ]
+      }
+    },
+    "/api/v1/content": {
+      "get": {
+        "operationId": "content_list",
+        "parameters": [
+          {
+            "name": "type",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/ContentType"
+            }
+          },
+          {
+            "name": "level",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "minimum": 1,
+              "maximum": 3,
+              "type": "number"
+            }
+          },
+          {
+            "name": "sort",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "level",
+                "-level"
+              ]
+            }
+          },
+          {
+            "name": "page",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "minimum": 1,
+              "maximum": 10000,
+              "default": 1,
+              "type": "number"
+            }
+          },
+          {
+            "name": "limit",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20,
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/ContentItemDto"
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "required": [
+                        "page",
+                        "limit",
+                        "total"
+                      ],
+                      "properties": {
+                        "page": {
+                          "type": "integer"
+                        },
+                        "limit": {
+                          "type": "integer"
+                        },
+                        "total": {
+                          "type": "integer"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Yayımlanmış içerikler; metin gövdesi tek içerik ucundadır",
+        "tags": [
+          "content"
+        ]
+      }
+    },
+    "/api/v1/content/levels": {
+      "get": {
+        "operationId": "content_levels",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/LevelDto"
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Düzeyler ve içerik sayıları",
+        "tags": [
+          "content"
+        ]
+      }
+    },
+    "/api/v1/content/{id}": {
+      "get": {
+        "operationId": "content_get",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "version",
+            "required": false,
+            "in": "query",
+            "description": "Boşsa en yeni yayımlanmış sürüm",
+            "schema": {
+              "minimum": 1,
+              "maximum": 1000000,
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/ContentDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Metin, kelimeler ve sıralama cümleleri",
+        "tags": [
+          "content"
+        ]
+      }
+    },
+    "/api/v1/content/{id}/questions": {
+      "get": {
+        "operationId": "content_questions",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "version",
+            "required": false,
+            "in": "query",
+            "description": "Boşsa en yeni yayımlanmış sürüm",
+            "schema": {
+              "minimum": 1,
+              "maximum": 1000000,
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/QuestionDto"
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Anlama soruları; doğru şık verilmez, cevapları sunucu değerlendirir",
+        "tags": [
+          "content"
+        ]
+      }
+    },
+    "/api/v1/reading/sessions": {
+      "post": {
+        "operationId": "reading_create",
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "description": "Kayıt için cihazda bir kez üretilir; yeniden denemede aynısı gönderilir",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateReadingDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/ReadingDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Okumayı kaydeder; hızı ve anlamayı sunucu hesaplar",
+        "tags": [
+          "reading"
+        ]
+      },
+      "get": {
+        "operationId": "reading_list",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "minimum": 1,
+              "maximum": 10000,
+              "default": 1,
+              "type": "number"
+            }
+          },
+          {
+            "name": "limit",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20,
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/ReadingDto"
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "required": [
+                        "page",
+                        "limit",
+                        "total"
+                      ],
+                      "properties": {
+                        "page": {
+                          "type": "integer"
+                        },
+                        "limit": {
+                          "type": "integer"
+                        },
+                        "total": {
+                          "type": "integer"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Profilin okumaları, yeniden eskiye",
+        "tags": [
+          "reading"
+        ]
+      }
+    },
+    "/api/v1/reading/sessions/{id}": {
+      "get": {
+        "operationId": "reading_get",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/ReadingDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Tek okuma",
+        "tags": [
+          "reading"
+        ]
+      }
+    },
+    "/api/v1/exercises": {
+      "get": {
+        "operationId": "exercises_list",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/ExerciseDto"
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Egzersizler ve geçerli kuralları",
+        "tags": [
+          "exercises"
+        ]
+      }
+    },
+    "/api/v1/exercises/sessions": {
+      "post": {
+        "operationId": "exercises_create",
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "description": "Kayıt için cihazda bir kez üretilir; yeniden denemede aynısı gönderilir",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateExerciseSessionDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/ExerciseSessionDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Biten egzersizi kaydeder; yıldızı sunucu hesaplar",
+        "tags": [
+          "exercises"
+        ]
+      },
+      "get": {
+        "operationId": "exercises_sessions",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "minimum": 1,
+              "maximum": 10000,
+              "default": 1,
+              "type": "number"
+            }
+          },
+          {
+            "name": "limit",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20,
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/ExerciseSessionDto"
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "required": [
+                        "page",
+                        "limit",
+                        "total"
+                      ],
+                      "properties": {
+                        "page": {
+                          "type": "integer"
+                        },
+                        "limit": {
+                          "type": "integer"
+                        },
+                        "total": {
+                          "type": "integer"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Profilin egzersiz kayıtları, yeniden eskiye",
+        "tags": [
+          "exercises"
+        ]
+      }
+    },
+    "/api/v1/exercises/{id}": {
+      "get": {
+        "operationId": "exercises_get",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/ExerciseDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Tek egzersiz",
+        "tags": [
+          "exercises"
+        ]
+      }
+    },
+    "/api/v1/progress/overview": {
+      "get": {
+        "operationId": "progress_overview",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/OverviewDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Bugün, bu hafta ve toplam",
+        "tags": [
+          "progress"
+        ]
+      }
+    },
+    "/api/v1/progress/daily": {
+      "get": {
+        "operationId": "progress_daily",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/DayDto"
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Son 30 gün",
+        "tags": [
+          "progress"
+        ]
+      }
+    },
+    "/api/v1/progress/weekly": {
+      "get": {
+        "operationId": "progress_weekly",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/WeekDto"
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Son 12 hafta",
+        "tags": [
+          "progress"
+        ]
+      }
+    },
+    "/api/v1/progress/reading": {
+      "get": {
+        "operationId": "progress_reading",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/ReadingPointDto"
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Okuma gelişimi: her metnin ilk okunuşu",
+        "tags": [
+          "progress"
+        ]
+      }
+    },
+    "/api/v1/gamification/summary": {
+      "get": {
+        "operationId": "gamification_summary",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/SummaryDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Yıldızlar, bölgeler, duraklar ve oyun aşamaları",
+        "tags": [
+          "gamification"
+        ]
+      }
+    },
+    "/api/v1/gamification/badges": {
+      "get": {
+        "operationId": "gamification_badges",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/BadgeDto"
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Rozetler",
+        "tags": [
+          "gamification"
+        ]
+      }
+    },
+    "/api/v1/learning-plans/today": {
+      "get": {
+        "operationId": "learningplans_today",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/PlanDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Bugünün adımları ve önerileri",
+        "tags": [
+          "learning-plans"
+        ]
+      }
+    },
+    "/api/v1/learning-plans/weekly": {
+      "get": {
+        "operationId": "learningplans_weekly",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "format": "uuid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/PlanDayDto"
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Son yedi günde hedefe ulaşma",
+        "tags": [
+          "learning-plans"
+        ]
+      }
+    },
+    "/api/v1/learners/{learnerId}/learning-profile": {
+      "get": {
+        "operationId": "learningengine_profile",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/LearningProfileDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Son değerlendirme; henüz yapılmadıysa data null",
+        "tags": [
+          "learning-engine"
+        ]
+      }
+    },
+    "/api/v1/learners/{learnerId}/learning-plan": {
+      "get": {
+        "operationId": "learningengine_plan",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/LearningPlanDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Bugünün planı; henüz oluşturulmadıysa data null",
+        "tags": [
+          "learning-engine"
+        ]
+      }
+    },
+    "/api/v1/learners/{learnerId}/learning-plan/weekly": {
+      "get": {
+        "operationId": "learningengine_week",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/PlannedDayDto"
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Bugünden başlayan yedi gün; bugünden sonrası öngörüdür",
+        "tags": [
+          "learning-engine"
+        ]
+      }
+    },
+    "/api/v1/learners/{learnerId}/learning-plan/generate": {
+      "post": {
+        "operationId": "learningengine_generate",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/LearningPlanDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Bugünün planını oluşturur; varsa aynısını verir",
+        "tags": [
+          "learning-engine"
+        ]
+      }
+    },
+    "/api/v1/learners/{learnerId}/learning-engine/evaluate": {
+      "post": {
+        "operationId": "learningengine_evaluate",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/LearningProfileDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Ölçümleri yeniden değerlendirir; senkronizasyondan sonra çağrılır",
+        "tags": [
+          "learning-engine"
+        ]
+      }
+    },
+    "/api/v1/learners/{learnerId}/learning-engine/decisions": {
+      "get": {
+        "operationId": "learningengine_decisions",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "minimum": 1,
+              "maximum": 10000,
+              "default": 1,
+              "type": "number"
+            }
+          },
+          {
+            "name": "limit",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20,
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/DecisionDto"
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "required": [
+                        "page",
+                        "limit",
+                        "total"
+                      ],
+                      "properties": {
+                        "page": {
+                          "type": "integer"
+                        },
+                        "limit": {
+                          "type": "integer"
+                        },
+                        "total": {
+                          "type": "integer"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Karar geçmişi, yeniden eskiye",
+        "tags": [
+          "learning-engine"
+        ]
+      }
+    },
+    "/api/v1/learners/{learnerId}/learning-engine/recommendations": {
+      "get": {
+        "operationId": "learningengine_recommendations",
+        "parameters": [
+          {
+            "name": "learnerId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "required": [
+                    "success",
+                    "data",
+                    "meta"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/RecommendationsDto"
+                    },
+                    "meta": {
+                      "type": "object",
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Sıradaki çalışma ve açıklamalar; plan yoksa data null",
+        "tags": [
+          "learning-engine"
+        ]
+      }
+    }
+  },
+  "info": {
+    "title": "OdakOkur API",
+    "description": "",
+    "version": "1.0",
+    "contact": {}
+  },
+  "tags": [],
+  "servers": [
+    {
+      "url": "http://localhost:3000",
+      "description": "Yerel geliştirme"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearer": {
+        "scheme": "bearer",
+        "bearerFormat": "JWT",
+        "type": "http"
+      }
+    },
+    "schemas": {
+      "RegisterDto": {
+        "type": "object",
+        "properties": {
+          "password": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 128
+          },
+          "firstName": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "lastName": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "email": {
+            "type": "string",
+            "maxLength": 254,
+            "format": "email"
+          }
+        },
+        "required": [
+          "password",
+          "email"
+        ]
+      },
+      "EmailDto": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "maxLength": 254,
+            "format": "email"
+          }
+        },
+        "required": [
+          "email"
+        ]
+      },
+      "TokensDto": {
+        "type": "object",
+        "properties": {
+          "accessToken": {
+            "type": "string"
+          },
+          "refreshToken": {
+            "type": "string"
+          },
+          "expiresInSec": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "accessToken",
+          "refreshToken",
+          "expiresInSec"
+        ]
+      },
+      "VerifyEmailDto": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "maxLength": 254,
+            "format": "email"
+          },
+          "code": {
+            "type": "string",
+            "pattern": "^\\d{6}$"
+          },
+          "deviceName": {
+            "type": "string",
+            "maxLength": 60
+          }
+        },
+        "required": [
+          "email",
+          "code"
+        ]
+      },
+      "LoginDto": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "maxLength": 254,
+            "format": "email"
+          },
+          "password": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "deviceName": {
+            "type": "string",
+            "maxLength": 60
+          }
+        },
+        "required": [
+          "email",
+          "password"
+        ]
+      },
+      "GoogleDto": {
+        "type": "object",
+        "properties": {
+          "idToken": {
+            "type": "string",
+            "maxLength": 5000
+          },
+          "deviceName": {
+            "type": "string",
+            "description": "Oturum listesinde görünür, ör. \"iPhone 17\"",
+            "maxLength": 60
+          }
+        },
+        "required": [
+          "idToken"
+        ]
+      },
+      "AppleDto": {
+        "type": "object",
+        "properties": {
+          "idToken": {
+            "type": "string",
+            "maxLength": 5000
+          },
+          "deviceName": {
+            "type": "string",
+            "description": "Oturum listesinde görünür, ör. \"iPhone 17\"",
+            "maxLength": 60
+          },
+          "nonce": {
+            "type": "string",
+            "description": "Apple'a SHA-256 özeti gönderilen rastgele değerin kendisi",
+            "minLength": 16,
+            "maxLength": 200
+          }
+        },
+        "required": [
+          "idToken",
+          "nonce"
+        ]
+      },
+      "RefreshDto": {
+        "type": "object",
+        "properties": {
+          "refreshToken": {
+            "type": "string",
+            "maxLength": 200
+          }
+        },
+        "required": [
+          "refreshToken"
+        ]
+      },
+      "ResetPasswordDto": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "maxLength": 254,
+            "format": "email"
+          },
+          "code": {
+            "type": "string",
+            "pattern": "^\\d{6}$"
+          },
+          "newPassword": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 128
+          }
+        },
+        "required": [
+          "email",
+          "code",
+          "newPassword"
+        ]
+      },
+      "ChangePasswordDto": {
+        "type": "object",
+        "properties": {
+          "currentPassword": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "newPassword": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 128
+          }
+        },
+        "required": [
+          "currentPassword",
+          "newPassword"
+        ]
+      },
+      "SessionDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "deviceName": {
+            "type": "string",
+            "nullable": true
+          },
+          "lastUsedAt": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "current": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "deviceName",
+          "lastUsedAt",
+          "current"
+        ]
+      },
+      "UserDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "firstName": {
+            "type": "string",
+            "nullable": true
+          },
+          "lastName": {
+            "type": "string",
+            "nullable": true
+          },
+          "createdAt": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "currentConsentVersion": {
+            "type": "string",
+            "description": "Çocuk profili açarken gösterilecek onay metninin sürümü"
+          }
+        },
+        "required": [
+          "id",
+          "email",
+          "firstName",
+          "lastName",
+          "createdAt",
+          "currentConsentVersion"
+        ]
+      },
+      "UpdateUserDto": {
+        "type": "object",
+        "properties": {
+          "firstName": {
+            "type": "string",
+            "nullable": true,
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "lastName": {
+            "type": "string",
+            "nullable": true,
+            "minLength": 1,
+            "maxLength": 60
+          }
+        }
+      },
+      "ProfileType": {
+        "type": "string",
+        "enum": [
+          "SELF",
+          "CHILD"
+        ]
+      },
+      "AgeBand": {
+        "type": "string",
+        "enum": [
+          "AGE_6_8",
+          "AGE_9_12",
+          "AGE_13_17",
+          "AGE_18_PLUS"
+        ]
+      },
+      "LearnerDto": {
+        "type": "object",
+        "properties": {
+          "profileType": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ProfileType"
+              }
+            ]
+          },
+          "ageBand": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/AgeBand"
+              }
+            ]
+          },
+          "id": {
+            "type": "string"
+          },
+          "nickname": {
+            "type": "string"
+          },
+          "avatar": {
+            "type": "string",
+            "nullable": true
+          },
+          "goalMinutes": {
+            "type": "number"
+          },
+          "readingLevel": {
+            "type": "number",
+            "description": "İçerik düzeyi, 1–3"
+          },
+          "consentActive": {
+            "type": "boolean",
+            "description": "Yetişkinin kendi profilinde her zaman true"
+          }
+        },
+        "required": [
+          "profileType",
+          "ageBand",
+          "id",
+          "nickname",
+          "avatar",
+          "goalMinutes",
+          "readingLevel",
+          "consentActive"
+        ]
+      },
+      "CreateLearnerDto": {
+        "type": "object",
+        "properties": {
+          "profileType": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ProfileType"
+              }
+            ]
+          },
+          "ageBand": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/AgeBand"
+              }
+            ]
+          },
+          "id": {
+            "type": "string",
+            "description": "Cihazda üretilir; yeniden denemede ikinci profil oluşmaz",
+            "format": "uuid"
+          },
+          "nickname": {
+            "type": "string",
+            "description": "Takma ad; gerçek ad istenmez",
+            "minLength": 1,
+            "maxLength": 20
+          },
+          "goalMinutes": {
+            "type": "number",
+            "minimum": 5,
+            "maximum": 60
+          },
+          "avatar": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]{1,30}$"
+          },
+          "consentVersion": {
+            "type": "string",
+            "description": "Çocuk profilinde zorunlu: velinin onayladığı metnin sürümü"
+          }
+        },
+        "required": [
+          "profileType",
+          "ageBand",
+          "id",
+          "nickname"
+        ]
+      },
+      "UpdateLearnerDto": {
+        "type": "object",
+        "properties": {
+          "ageBand": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/AgeBand"
+              }
+            ]
+          },
+          "nickname": {
+            "type": "string",
+            "description": "Takma ad; gerçek ad istenmez",
+            "minLength": 1,
+            "maxLength": 20
+          },
+          "goalMinutes": {
+            "type": "number",
+            "minimum": 5,
+            "maximum": 60
+          },
+          "avatar": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]{1,30}$"
+          }
+        }
+      },
+      "ConsentAction": {
+        "type": "string",
+        "enum": [
+          "GRANTED",
+          "WITHDRAWN"
+        ],
+        "description": "WITHDRAWN, profilin sunucudaki bütün çalışma kayıtlarını da siler"
+      },
+      "ConsentDto": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "description": "WITHDRAWN, profilin sunucudaki bütün çalışma kayıtlarını da siler",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ConsentAction"
+              }
+            ]
+          },
+          "textVersion": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40
+          }
+        },
+        "required": [
+          "action",
+          "textVersion"
+        ]
+      },
+      "ContentType": {
+        "type": "string",
+        "enum": [
+          "READING"
+        ]
+      },
+      "ContentItemDto": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ContentType"
+              }
+            ]
+          },
+          "id": {
+            "type": "string"
+          },
+          "slug": {
+            "type": "string",
+            "description": "Uygulamadaki metin kimliğinin sürümsüz hâli, ör. \"tohum\""
+          },
+          "level": {
+            "type": "number"
+          },
+          "ageMin": {
+            "type": "number"
+          },
+          "ageMax": {
+            "type": "number",
+            "nullable": true
+          },
+          "region": {
+            "type": "number",
+            "nullable": true,
+            "description": "Öğrenme dünyasındaki bölge sırası; haritada yoksa null"
+          },
+          "version": {
+            "type": "number"
+          },
+          "title": {
+            "type": "string"
+          },
+          "wordCount": {
+            "type": "number"
+          },
+          "estimatedMinutes": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "type",
+          "id",
+          "slug",
+          "level",
+          "ageMin",
+          "ageMax",
+          "region",
+          "version",
+          "title",
+          "wordCount",
+          "estimatedMinutes"
+        ]
+      },
+      "LevelDto": {
+        "type": "object",
+        "properties": {
+          "level": {
+            "type": "number"
+          },
+          "ageMin": {
+            "type": "number"
+          },
+          "ageMax": {
+            "type": "number",
+            "nullable": true
+          },
+          "count": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "level",
+          "ageMin",
+          "ageMax",
+          "count"
+        ]
+      },
+      "ContentDto": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ContentType"
+              }
+            ]
+          },
+          "words": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            },
+            "description": "Kelime → anlam"
+          },
+          "text": {
+            "type": "string"
+          },
+          "ordering": {
+            "description": "Doğru sırasıyla cümleler",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "id": {
+            "type": "string"
+          },
+          "slug": {
+            "type": "string",
+            "description": "Uygulamadaki metin kimliğinin sürümsüz hâli, ör. \"tohum\""
+          },
+          "level": {
+            "type": "number"
+          },
+          "ageMin": {
+            "type": "number"
+          },
+          "ageMax": {
+            "type": "number",
+            "nullable": true
+          },
+          "region": {
+            "type": "number",
+            "nullable": true,
+            "description": "Öğrenme dünyasındaki bölge sırası; haritada yoksa null"
+          },
+          "version": {
+            "type": "number"
+          },
+          "title": {
+            "type": "string"
+          },
+          "wordCount": {
+            "type": "number"
+          },
+          "estimatedMinutes": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "type",
+          "words",
+          "text",
+          "ordering",
+          "id",
+          "slug",
+          "level",
+          "ageMin",
+          "ageMax",
+          "region",
+          "version",
+          "title",
+          "wordCount",
+          "estimatedMinutes"
+        ]
+      },
+      "QuestionDto": {
+        "type": "object",
+        "properties": {
+          "position": {
+            "type": "number"
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "options": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "position",
+          "prompt",
+          "options"
+        ]
+      },
+      "ReadingDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "learnerId": {
+            "type": "string"
+          },
+          "contentId": {
+            "type": "string"
+          },
+          "contentVersion": {
+            "type": "number"
+          },
+          "title": {
+            "type": "string"
+          },
+          "level": {
+            "type": "number"
+          },
+          "startedAt": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "completedAt": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "activeMs": {
+            "type": "number"
+          },
+          "wordCount": {
+            "type": "number"
+          },
+          "wpm": {
+            "type": "number",
+            "nullable": true,
+            "description": "6–8 yaşta ve gerçekçi olmayan sürede null"
+          },
+          "comprehensionCorrect": {
+            "type": "number"
+          },
+          "comprehensionTotal": {
+            "type": "number"
+          },
+          "comprehension": {
+            "type": "number"
+          },
+          "stars": {
+            "type": "number"
+          },
+          "repeat": {
+            "type": "boolean",
+            "description": "Metnin ilk okunuşu değilse true; gelişim grafiğine girmez"
+          }
+        },
+        "required": [
+          "id",
+          "learnerId",
+          "contentId",
+          "contentVersion",
+          "title",
+          "level",
+          "startedAt",
+          "completedAt",
+          "activeMs",
+          "wordCount",
+          "wpm",
+          "comprehensionCorrect",
+          "comprehensionTotal",
+          "comprehension",
+          "stars",
+          "repeat"
+        ]
+      },
+      "CreateReadingDto": {
+        "type": "object",
+        "properties": {
+          "contentId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "contentVersion": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 1000000
+          },
+          "answers": {
+            "description": "Seçilen şıkların sırası, soru sırasıyla. Doğru sayısını sunucu hesaplar",
+            "maxItems": 50,
+            "type": "array",
+            "items": {
+              "type": "number",
+              "maximum": 20,
+              "minimum": 0
+            }
+          },
+          "learnerId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "startedAt": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "completedAt": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "activeMs": {
+            "type": "number",
+            "description": "Duraklama ve arka plan hariç süre",
+            "minimum": 1,
+            "maximum": 14400000
+          }
+        },
+        "required": [
+          "contentId",
+          "contentVersion",
+          "answers",
+          "learnerId",
+          "startedAt",
+          "completedAt",
+          "activeMs"
+        ]
+      },
+      "RulesDto": {
+        "type": "object",
+        "properties": {
+          "starErrors": {
+            "nullable": true,
+            "description": "[3 yıldız için en çok hata, 2 yıldız için en çok hata]",
+            "type": "array",
+            "items": {
+              "type": "integer"
+            }
+          },
+          "content": {
+            "enum": [
+              "required",
+              "optional",
+              "none"
+            ],
+            "type": "string"
+          },
+          "maxStage": {
+            "type": "number",
+            "nullable": true
+          }
+        },
+        "required": [
+          "starErrors",
+          "content",
+          "maxStage"
+        ]
+      },
+      "ExerciseDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "code": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "version": {
+            "type": "number"
+          },
+          "rules": {
+            "$ref": "#/components/schemas/RulesDto"
+          }
+        },
+        "required": [
+          "id",
+          "code",
+          "category",
+          "title",
+          "version",
+          "rules"
+        ]
+      },
+      "ExerciseSessionDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "learnerId": {
+            "type": "string"
+          },
+          "exerciseCode": {
+            "type": "string"
+          },
+          "exerciseVersion": {
+            "type": "number"
+          },
+          "contentId": {
+            "type": "string",
+            "nullable": true
+          },
+          "contentVersion": {
+            "type": "number",
+            "nullable": true
+          },
+          "stage": {
+            "type": "number",
+            "nullable": true
+          },
+          "errors": {
+            "type": "number"
+          },
+          "activeMs": {
+            "type": "number"
+          },
+          "startedAt": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "completedAt": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "stars": {
+            "type": "number",
+            "nullable": true
+          }
+        },
+        "required": [
+          "id",
+          "learnerId",
+          "exerciseCode",
+          "exerciseVersion",
+          "contentId",
+          "contentVersion",
+          "stage",
+          "errors",
+          "activeMs",
+          "startedAt",
+          "completedAt",
+          "stars"
+        ]
+      },
+      "CreateExerciseSessionDto": {
+        "type": "object",
+        "properties": {
+          "exerciseId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "exerciseVersion": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 1000000
+          },
+          "stage": {
+            "type": "number",
+            "description": "Oynanan aşama; aşamasız egzersizde ve haritadaki harf durağında boş",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "contentId": {
+            "type": "string",
+            "description": "Metne bağlı egzersizlerde zorunlu",
+            "format": "uuid"
+          },
+          "contentVersion": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 1000000
+          },
+          "errors": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10000
+          },
+          "learnerId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "startedAt": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "completedAt": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "activeMs": {
+            "type": "number",
+            "description": "Duraklama ve arka plan hariç süre",
+            "minimum": 1,
+            "maximum": 14400000
+          }
+        },
+        "required": [
+          "exerciseId",
+          "exerciseVersion",
+          "errors",
+          "learnerId",
+          "startedAt",
+          "completedAt",
+          "activeMs"
+        ]
+      },
+      "ReadingPointDto": {
+        "type": "object",
+        "properties": {
+          "contentId": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "level": {
+            "type": "number",
+            "description": "Farklı düzeylerin hızları birbiriyle karşılaştırılmaz"
+          },
+          "completedAt": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "wpm": {
+            "type": "number",
+            "nullable": true,
+            "description": "6–8 yaşta ve gerçekçi olmayan sürede null"
+          },
+          "comprehension": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "contentId",
+          "title",
+          "level",
+          "completedAt",
+          "wpm",
+          "comprehension"
+        ]
+      },
+      "OverviewDto": {
+        "type": "object",
+        "properties": {
+          "todayMs": {
+            "type": "number"
+          },
+          "goalMs": {
+            "type": "number"
+          },
+          "weekMs": {
+            "type": "number"
+          },
+          "totalMs": {
+            "type": "number"
+          },
+          "readings": {
+            "type": "number"
+          },
+          "exercises": {
+            "type": "number"
+          },
+          "streakDays": {
+            "type": "number"
+          },
+          "lastReading": {
+            "nullable": true,
+            "description": "Güncel düzeydeki son ilk okuma",
+            "type": "object",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ReadingPointDto"
+              }
+            ]
+          }
+        },
+        "required": [
+          "todayMs",
+          "goalMs",
+          "weekMs",
+          "totalMs",
+          "readings",
+          "exercises",
+          "streakDays",
+          "lastReading"
+        ]
+      },
+      "DayDto": {
+        "type": "object",
+        "properties": {
+          "day": {
+            "type": "string",
+            "description": "Türkiye saatine göre gün, ör. 2026-12-15"
+          },
+          "activeMs": {
+            "type": "number"
+          },
+          "readings": {
+            "type": "number"
+          },
+          "exercises": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "day",
+          "activeMs",
+          "readings",
+          "exercises"
+        ]
+      },
+      "WeekDto": {
+        "type": "object",
+        "properties": {
+          "weekStart": {
+            "type": "string",
+            "description": "Haftanın pazartesisi"
+          },
+          "activeMs": {
+            "type": "number"
+          },
+          "activeDays": {
+            "type": "number"
+          },
+          "readings": {
+            "type": "number"
+          },
+          "exercises": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "weekStart",
+          "activeMs",
+          "activeDays",
+          "readings",
+          "exercises"
+        ]
+      },
+      "StopDto": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "stars": {
+            "type": "number",
+            "description": "En iyi sonuç; tamamlanmadıysa 0"
+          }
+        },
+        "required": [
+          "code",
+          "stars"
+        ]
+      },
+      "RegionDto": {
+        "type": "object",
+        "properties": {
+          "region": {
+            "type": "number"
+          },
+          "contentId": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "unlocked": {
+            "type": "boolean"
+          },
+          "completed": {
+            "type": "boolean"
+          },
+          "stops": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/StopDto"
+            }
+          }
+        },
+        "required": [
+          "region",
+          "contentId",
+          "title",
+          "unlocked",
+          "completed",
+          "stops"
+        ]
+      },
+      "StageDto": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "stage": {
+            "type": "number",
+            "description": "Oynanacak aşama"
+          },
+          "maxStage": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "code",
+          "stage",
+          "maxStage"
+        ]
+      },
+      "SummaryDto": {
+        "type": "object",
+        "properties": {
+          "stars": {
+            "type": "number"
+          },
+          "maxStars": {
+            "type": "number"
+          },
+          "regions": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RegionDto"
+            }
+          },
+          "stages": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/StageDto"
+            }
+          }
+        },
+        "required": [
+          "stars",
+          "maxStars",
+          "regions",
+          "stages"
+        ]
+      },
+      "BadgeDto": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "earned": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "code",
+          "title",
+          "earned"
+        ]
+      },
+      "TaskDto": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "enum": [
+              "WARMUP",
+              "READING",
+              "SPEED_DRILL"
+            ],
+            "type": "string"
+          },
+          "done": {
+            "type": "boolean"
+          },
+          "exerciseCode": {
+            "type": "string",
+            "nullable": true,
+            "description": "Önerilen egzersiz; okumada null"
+          },
+          "contentId": {
+            "type": "string",
+            "nullable": true,
+            "description": "Önerilen metin; ısınmada null"
+          }
+        },
+        "required": [
+          "type",
+          "done",
+          "exerciseCode",
+          "contentId"
+        ]
+      },
+      "PlanDto": {
+        "type": "object",
+        "properties": {
+          "day": {
+            "type": "string"
+          },
+          "goalMs": {
+            "type": "number"
+          },
+          "activeMs": {
+            "type": "number"
+          },
+          "tasks": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TaskDto"
+            }
+          }
+        },
+        "required": [
+          "day",
+          "goalMs",
+          "activeMs",
+          "tasks"
+        ]
+      },
+      "PlanDayDto": {
+        "type": "object",
+        "properties": {
+          "day": {
+            "type": "string"
+          },
+          "goalMs": {
+            "type": "number"
+          },
+          "activeMs": {
+            "type": "number"
+          },
+          "goalReached": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "day",
+          "goalMs",
+          "activeMs",
+          "goalReached"
+        ]
+      },
+      "ReadingMetricsDto": {
+        "type": "object",
+        "properties": {
+          "trend": {
+            "nullable": true,
+            "enum": [
+              "UP",
+              "STABLE",
+              "DOWN"
+            ],
+            "type": "string"
+          },
+          "samples": {
+            "type": "number"
+          },
+          "wpm": {
+            "type": "number",
+            "nullable": true,
+            "description": "Son okumaların ortalaması; veri azsa veya 6–8 yaşta null"
+          }
+        },
+        "required": [
+          "trend",
+          "samples",
+          "wpm"
+        ]
+      },
+      "ComprehensionMetricsDto": {
+        "type": "object",
+        "properties": {
+          "trend": {
+            "nullable": true,
+            "enum": [
+              "UP",
+              "STABLE",
+              "DOWN"
+            ],
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "INSUFFICIENT_DATA",
+              "LOW",
+              "ON_TARGET",
+              "HIGH"
+            ],
+            "type": "string"
+          },
+          "samples": {
+            "type": "number"
+          },
+          "average": {
+            "type": "number",
+            "nullable": true
+          }
+        },
+        "required": [
+          "trend",
+          "status",
+          "samples",
+          "average"
+        ]
+      },
+      "GameMetricsDto": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "enum": [
+              "INSUFFICIENT_DATA",
+              "LOW",
+              "ON_TARGET",
+              "HIGH"
+            ],
+            "type": "string"
+          },
+          "samples": {
+            "type": "number"
+          },
+          "averageStars": {
+            "type": "number",
+            "nullable": true,
+            "description": "1–3 yıldız ortalaması; doğruluk yüzdesi değildir"
+          }
+        },
+        "required": [
+          "status",
+          "samples",
+          "averageStars"
+        ]
+      },
+      "ConsistencyMetricsDto": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "NEW",
+              "RETURNING",
+              "REGULAR",
+              "IRREGULAR"
+            ]
+          },
+          "activeDays": {
+            "type": "number",
+            "description": "Son 14 gündeki çalışma günü"
+          },
+          "daysSinceLast": {
+            "type": "number",
+            "nullable": true
+          },
+          "goalRate": {
+            "type": "number",
+            "nullable": true
+          }
+        },
+        "required": [
+          "status",
+          "activeDays",
+          "daysSinceLast",
+          "goalRate"
+        ]
+      },
+      "LearningProfileDto": {
+        "type": "object",
+        "properties": {
+          "level": {
+            "type": "number",
+            "description": "Önerilen metin düzeyi, 1–3"
+          },
+          "reading": {
+            "$ref": "#/components/schemas/ReadingMetricsDto"
+          },
+          "comprehension": {
+            "$ref": "#/components/schemas/ComprehensionMetricsDto"
+          },
+          "attention": {
+            "$ref": "#/components/schemas/GameMetricsDto"
+          },
+          "memory": {
+            "$ref": "#/components/schemas/GameMetricsDto"
+          },
+          "consistency": {
+            "$ref": "#/components/schemas/ConsistencyMetricsDto"
+          },
+          "strengths": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "focusAreas": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "dailyGoalMinutes": {
+            "type": "number"
+          },
+          "weeklyGoalMinutes": {
+            "type": "number"
+          },
+          "messages": {
+            "description": "Kullanıcıya gösterilecek sabit cümleler, önem sırasıyla",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "rulesetVersion": {
+            "type": "string"
+          },
+          "evaluatedAt": {
+            "format": "date-time",
+            "type": "string"
+          }
+        },
+        "required": [
+          "level",
+          "reading",
+          "comprehension",
+          "attention",
+          "memory",
+          "consistency",
+          "strengths",
+          "focusAreas",
+          "dailyGoalMinutes",
+          "weeklyGoalMinutes",
+          "messages",
+          "rulesetVersion",
+          "evaluatedAt"
+        ]
+      },
+      "TodayTaskDto": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "enum": [
+              "ATTENTION",
+              "READING",
+              "LANGUAGE",
+              "SPEED",
+              "MEMORY"
+            ],
+            "type": "string"
+          },
+          "done": {
+            "type": "boolean",
+            "description": "Bugün senkronlanan oturumlardan hesaplanır"
+          },
+          "exerciseCode": {
+            "type": "string",
+            "nullable": true,
+            "description": "Okumada null"
+          },
+          "contentId": {
+            "type": "string",
+            "nullable": true
+          },
+          "contentTitle": {
+            "type": "string",
+            "nullable": true
+          },
+          "stage": {
+            "type": "number",
+            "nullable": true
+          },
+          "targetWpm": {
+            "type": "number",
+            "nullable": true,
+            "description": "Yalnızca tempolu okumada"
+          },
+          "minutes": {
+            "type": "number"
+          },
+          "ruleCode": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "area",
+          "done",
+          "exerciseCode",
+          "contentId",
+          "contentTitle",
+          "stage",
+          "targetWpm",
+          "minutes",
+          "ruleCode",
+          "reason"
+        ]
+      },
+      "LearningPlanDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "day": {
+            "type": "string"
+          },
+          "targetMinutes": {
+            "type": "number"
+          },
+          "tasks": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TodayTaskDto"
+            }
+          },
+          "messages": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "rulesetVersion": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "day",
+          "targetMinutes",
+          "tasks",
+          "messages",
+          "rulesetVersion"
+        ]
+      },
+      "PlanTaskDto": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "enum": [
+              "ATTENTION",
+              "READING",
+              "LANGUAGE",
+              "SPEED",
+              "MEMORY"
+            ],
+            "type": "string"
+          },
+          "exerciseCode": {
+            "type": "string",
+            "nullable": true,
+            "description": "Okumada null"
+          },
+          "contentId": {
+            "type": "string",
+            "nullable": true
+          },
+          "contentTitle": {
+            "type": "string",
+            "nullable": true
+          },
+          "stage": {
+            "type": "number",
+            "nullable": true
+          },
+          "targetWpm": {
+            "type": "number",
+            "nullable": true,
+            "description": "Yalnızca tempolu okumada"
+          },
+          "minutes": {
+            "type": "number"
+          },
+          "ruleCode": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "area",
+          "exerciseCode",
+          "contentId",
+          "contentTitle",
+          "stage",
+          "targetWpm",
+          "minutes",
+          "ruleCode",
+          "reason"
+        ]
+      },
+      "PlannedDayDto": {
+        "type": "object",
+        "properties": {
+          "day": {
+            "type": "string"
+          },
+          "minutes": {
+            "type": "number"
+          },
+          "tasks": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PlanTaskDto"
+            }
+          }
+        },
+        "required": [
+          "day",
+          "minutes",
+          "tasks"
+        ]
+      },
+      "DecisionDto": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "RULE",
+              "LEVEL_CHANGE",
+              "EXERCISE_SELECTION"
+            ]
+          },
+          "input": {
+            "type": "object",
+            "additionalProperties": true
+          },
+          "id": {
+            "type": "string"
+          },
+          "selected": {
+            "type": "string",
+            "nullable": true
+          },
+          "reason": {
+            "type": "string"
+          },
+          "ruleCode": {
+            "type": "string"
+          },
+          "ruleVersion": {
+            "type": "string"
+          },
+          "createdAt": {
+            "format": "date-time",
+            "type": "string"
+          }
+        },
+        "required": [
+          "type",
+          "input",
+          "id",
+          "selected",
+          "reason",
+          "ruleCode",
+          "ruleVersion",
+          "createdAt"
+        ]
+      },
+      "RecommendationsDto": {
+        "type": "object",
+        "properties": {
+          "next": {
+            "nullable": true,
+            "description": "Bugünkü planın ilk tamamlanmamış adımı; plan bittiyse null",
+            "type": "object",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/TodayTaskDto"
+              }
+            ]
+          },
+          "messages": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "next",
+          "messages"
+        ]
+      }
+    }
+  }
+}

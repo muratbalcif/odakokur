@@ -1,6 +1,6 @@
 # OdakOkur
 
-Flutter ile Android ve iOS uygulaması. Sunucu ve hesap yok; veriler cihazda tutulur.
+Flutter ile Android ve iOS uygulaması. Veriler cihazda tutulur; `backend/` henüz bağlı değildir (Faz 2).
 
 ```bash
 flutter run

@@ -1,0 +1,23 @@
+# Yerel geliştirme. Portlar yalnızca bu bilgisayara açıktır; parola canlıda kullanılmaz.
+name: odakokur
+services:
+  postgres:
+    image: postgres:18-alpine
+    environment: { POSTGRES_USER: odakokur, POSTGRES_PASSWORD: yerel, POSTGRES_DB: odakokur }
+    ports: ['127.0.0.1:5433:5432']
+    volumes: ['pg:/var/lib/postgresql']
+    healthcheck: { test: ['CMD', 'pg_isready', '-U', 'odakokur', '-h', '127.0.0.1'], interval: 2s, retries: 30 }
+  redis:
+    image: redis:8-alpine
+    ports: ['127.0.0.1:6380:6379']
+    healthcheck: { test: ['CMD', 'redis-cli', 'ping'], interval: 2s, retries: 30 }
+  api:
+    profiles: [api]
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://odakokur:yerel@postgres:5432/odakokur
+      REDIS_URL: redis://redis:6379/0
+    ports: ['127.0.0.1:3000:3000']
+    depends_on: { postgres: { condition: service_healthy }, redis: { condition: service_healthy } }
+volumes: { pg: {} }

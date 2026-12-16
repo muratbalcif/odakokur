@@ -1,0 +1,2226 @@
+[
+  {
+    "slug": "tohum",
+    "version": 1,
+    "level": 1,
+    "region": 1,
+    "title": "Küçük Tohum",
+    "text": "Can bir saksıya toprak koydu. Toprağın içine bir fasulye tohumu bıraktı. Sonra tohumu biraz suladı.\n\nErtesi gün saksıya baktı. Hiçbir şey görmedi. Can üzüldü. Dedesi, \"Tohumun zamana ihtiyacı var,\" dedi.\n\nCan her sabah toprağı kontrol etti. Toprak kuruyunca su verdi. Bir hafta sonra küçük, yeşil bir filiz gördü. Can çok sevindi ve hemen dedesini çağırdı.",
+    "wordCount": 55,
+    "words": {
+      "saksı": "İçinde bitki yetiştirilen kap",
+      "filiz": "Tohumdan yeni çıkan küçük bitki",
+      "ertesi gün": "Bir sonraki gün",
+      "kontrol etmek": "Bir şeye bakıp incelemek"
+    },
+    "ordering": [
+      "Can saksıya toprak koydu.",
+      "Fasulye tohumunu bıraktı.",
+      "Dedesi beklemesini söyledi.",
+      "Küçük, yeşil bir filiz gördü."
+    ],
+    "questions": [
+      {
+        "prompt": "Can saksıya ne tohumu ekti?",
+        "options": [
+          "Elma",
+          "Fasulye",
+          "Çiçek"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Can ilk başta neden üzüldü?",
+        "options": [
+          "Saksı yere düşüp kırıldı",
+          "Suyu bitti",
+          "Filizi göremedi"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Can toprağa ne zaman su verdi?",
+        "options": [
+          "Toprak kuruyunca",
+          "Her saat",
+          "Her gün yatmadan önce"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "slug": "kedi",
+    "version": 1,
+    "level": 1,
+    "region": 2,
+    "title": "Pamuk Nerede?",
+    "text": "Elif okuldan eve geldi. Kedisi Pamuk kapıda yoktu. Elif koltuğun altına baktı. Pamuk orada da yoktu.\n\nElif mutfağa gitti. Annesi çorba pişiriyordu. \"Pamuk'u gördün mü?\" diye sordu. Annesi gülümsedi. \"Sessizce dinle,\" dedi.\n\nElif durdu ve dinledi. Çamaşır sepetinden bir ses geliyordu. Sepetin içine baktı. Pamuk, temiz havluların üstünde uyuyordu.",
+    "wordCount": 49,
+    "words": {
+      "sepet": "İçine eşya konan örme kap",
+      "havlu": "Kurulanmak için kullanılan bez",
+      "gülümsemek": "Sessizce, hafifçe gülmek",
+      "koltuk": "Oturmak için kullanılan rahat eşya"
+    },
+    "ordering": [
+      "Elif okuldan eve geldi.",
+      "Koltuğun altına baktı.",
+      "Annesine Pamuk'u sordu.",
+      "Pamuk'u sepette buldu."
+    ],
+    "questions": [
+      {
+        "prompt": "Pamuk kimdir?",
+        "options": [
+          "Elif'in annesi",
+          "Elif'in kedisi",
+          "Elif'in arkadaşı"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Annesi mutfakta ne yapıyordu?",
+        "options": [
+          "Çorba pişiriyordu",
+          "Kitap okuyordu",
+          "Islak havluları yıkıyordu"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Pamuk nerede uyuyordu?",
+        "options": [
+          "Koltuğun altında",
+          "Kapının önünde",
+          "Çamaşır sepetinde"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "slug": "ay",
+    "version": 1,
+    "level": 1,
+    "region": 3,
+    "title": "Ay Nereye Gitti?",
+    "text": "Deniz her gece pencereden Ay'a bakardı. Bir akşam gökyüzüne baktı. Ay görünmüyordu. Deniz şaşırdı.\n\nAblasına koştu. \"Ay kaybolmuş!\" dedi. Ablası pencereye geldi. Gökyüzü bulutlarla kaplıydı. \"Ay kaybolmadı. Bulutların arkasında,\" dedi.\n\nBiraz sonra rüzgâr esti. Bulutlar yavaşça uzaklaştı. Parlak Ay yeniden göründü. Deniz ona el salladı ve mutlu bir şekilde uyudu.",
+    "wordCount": 50,
+    "words": {
+      "kaybolmak": "Görünmez olmak, bulunamamak",
+      "parlak": "Işık saçan",
+      "rüzgâr": "Havanın esmesi",
+      "uzaklaşmak": "Daha uzağa gitmek"
+    },
+    "ordering": [
+      "Deniz Ay'ı göremedi.",
+      "Ablasına koştu.",
+      "Rüzgâr bulutları götürdü.",
+      "Deniz Ay'a el salladı."
+    ],
+    "questions": [
+      {
+        "prompt": "Deniz neden şaşırdı?",
+        "options": [
+          "Ay görünmüyordu",
+          "Yağmur yağıyordu",
+          "Ablası uyuyordu"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Ay neredeydi?",
+        "options": [
+          "Denizin en derin yerinde",
+          "Evin içinde",
+          "Bulutların arkasında"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Bulutlar nasıl uzaklaştı?",
+        "options": [
+          "Güneş doğdu",
+          "Rüzgâr esti",
+          "Deniz el salladı"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "slug": "ucurtma",
+    "version": 1,
+    "level": 1,
+    "region": 4,
+    "title": "Kırmızı Uçurtma",
+    "text": "Ece kırmızı bir uçurtma yaptı. Uçurtmanın uzun bir kuyruğu vardı. Ece onu tepeye götürdü.\n\nUçurtmayı havaya attı. Uçurtma yere düştü. Ece bir daha denedi. Uçurtma yine düştü. Babası, \"Rüzgârı bekleyelim,\" dedi.\n\nBiraz sonra ağaçların yaprakları sallandı. Rüzgâr çıkmıştı! Ece ipi sıkıca tuttu ve koştu. Uçurtma yükseldi. Kırmızı kuyruğu gökyüzünde dans ediyordu.",
+    "wordCount": 51,
+    "words": {
+      "tepe": "Çevresinden yüksek yer",
+      "yükselmek": "Yukarı doğru çıkmak",
+      "sallanmak": "Bir o yana bir bu yana hareket etmek",
+      "sıkıca": "Gevşek olmadan, kuvvetle"
+    },
+    "ordering": [
+      "Ece uçurtma yaptı.",
+      "Uçurtma yere düştü.",
+      "Yapraklar sallandı.",
+      "Uçurtma gökyüzüne yükseldi."
+    ],
+    "questions": [
+      {
+        "prompt": "Uçurtma ne renkti?",
+        "options": [
+          "Mavi",
+          "Sarı",
+          "Kırmızı"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Uçurtma ilk başta neden uçmadı?",
+        "options": [
+          "Rüzgâr yoktu",
+          "İpi kopmuştu",
+          "Yağmur yağıyordu"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Rüzgârın çıktığı nasıl anlaşıldı?",
+        "options": [
+          "Babası pencereden seslendi",
+          "Yapraklar sallandı",
+          "Hava karardı"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "slug": "kardan",
+    "version": 1,
+    "level": 1,
+    "region": 5,
+    "title": "Kardan Adamın Atkısı",
+    "text": "Gece çok kar yağdı. Sabah bahçe bembeyazdı. Ali ve Nur hemen dışarı çıktı.\n\nÖnce büyük bir kar topu yaptılar. Üstüne küçük bir top koydular. Burnu için havuç, gözleri için iki düğme buldular. Nur, \"Üşümesin!\" dedi ve atkısını kardan adama taktı.\n\nÖğlen güneş açtı. Kardan adam yavaş yavaş eridi. Yerde havuç, düğmeler ve ıslak bir atkı kaldı. Ali güldü. \"Yine kar yağınca yenisini yaparız,\" dedi.",
+    "wordCount": 64,
+    "words": {
+      "atkı": "Soğuktan korunmak için boyna sarılan örgü",
+      "erimek": "Isınıp suya dönüşmek",
+      "düğme": "Giysinin önünü kapatan küçük parça",
+      "bembeyaz": "Her yeri çok beyaz"
+    },
+    "ordering": [
+      "Gece kar yağdı.",
+      "Çocuklar büyük bir kar topu yaptı.",
+      "Nur atkısını taktı.",
+      "Kardan adam eridi."
+    ],
+    "questions": [
+      {
+        "prompt": "Kardan adamın burnu neydi?",
+        "options": [
+          "Düğme",
+          "Havuç",
+          "Taş"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Nur atkısını neden kardan adama taktı?",
+        "options": [
+          "Üşümesin diye",
+          "Islandığı için",
+          "Atkıyı sevmediği için"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Kardan adam neden eridi?",
+        "options": [
+          "Ali onu devirdi",
+          "Gece oldu",
+          "Güneş açtı"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "slug": "saat",
+    "version": 1,
+    "level": 1,
+    "region": 6,
+    "title": "Duran Saat",
+    "text": "Duvarda eski bir saat vardı. Her gün tik tak diye ses çıkarırdı. Bir sabah Ayşe ses duymadı. Saat durmuştu.\n\nAyşe anneannesine haber verdi. \"Saat bozuldu!\" dedi. Anneannesi gülümsedi. Çekmeceden küçük bir anahtar çıkardı. \"Bozulmadı. Onu kurmayı unuttum,\" dedi.\n\nAnahtarı Ayşe'ye verdi. Ayşe anahtarı saatin deliğine soktu ve yavaşça çevirdi. Tik tak, tik tak! Saat yeniden çalıştı. Artık onu her hafta Ayşe kuracaktı.",
+    "wordCount": 62,
+    "words": {
+      "çekmece": "Dolabın ya da masanın çekilip açılan gözü",
+      "anahtar": "Kilit açmaya ya da saat kurmaya yarayan araç",
+      "bozulmak": "Çalışmaz hâle gelmek",
+      "çevirmek": "Döndürmek"
+    },
+    "ordering": [
+      "Ayşe saatin sesini duymadı.",
+      "Anneannesine haber verdi.",
+      "Anneannesi anahtarı çıkardı.",
+      "Ayşe saati kurdu."
+    ],
+    "questions": [
+      {
+        "prompt": "Ayşe saatin durduğunu nasıl anladı?",
+        "options": [
+          "Ses duymadı",
+          "Saat yere düştü",
+          "Anneannesi söyledi"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Anahtar neredeydi?",
+        "options": [
+          "Duvarda",
+          "Ayşe'nin cebinde",
+          "Çekmecede"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Saat neden durmuştu?",
+        "options": [
+          "Kırılmıştı",
+          "Kurulmamıştı",
+          "Islanmıştı"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "slug": "orman",
+    "version": 1,
+    "level": 2,
+    "region": 1,
+    "title": "Ormanın Gizli Yaşamı",
+    "text": "Bir ormanda yürürken çoğunlukla ağaçları fark ederiz. Oysa toprağın altında ve dalların arasında, birbirine bağlı pek çok canlı yaşar.\n\nAğaçların kökleri topraktan su ve mineral alır. Bazı mantarlar bu köklere tutunur. Mantarlar ağacın daha fazla su ve mineral almasına yardım eder. Ağaç da güneş ışığıyla ürettiği besinin bir bölümünü mantarla paylaşır. Böylece ikisi de kazançlı çıkar.\n\nOrmandaki yardımlaşma yalnızca toprağın altında değildir. Alakargalar kış için meşe palamutlarını toprağa gömer. Gömdükleri palamutların bazılarını geri almazlar. Bu palamutlardan bir kısmı baharda filizlenir ve yeni bir meşe ağacı büyümeye başlar.\n\nYere düşen yapraklar da boşa gitmez. Solucanlar, böcekler ve gözle görülemeyecek kadar küçük canlılar yaprakları parçalar. Parçalanan yapraklar toprağı zenginleştirir. Bir sonraki yürüyüşünde yere de dikkatle bak: Ormanın en çalışkan canlıları ayaklarının altında olabilir.",
+    "wordCount": 121,
+    "words": {
+      "kök": "Bitkinin topraktan su alan bölümü",
+      "palamut": "Meşe ağacının meyvesi",
+      "filizlenmek": "Tohumdan yeni bitki çıkması",
+      "zenginleştirmek": "Daha verimli, daha dolu hâle getirmek"
+    },
+    "ordering": [
+      "Mantarlar köklere tutunup ağaca yardım eder.",
+      "Ağaç besinini mantarla paylaşır.",
+      "Alakargalar palamutları toprağa gömer.",
+      "Küçük canlılar düşen yaprakları parçalar."
+    ],
+    "questions": [
+      {
+        "prompt": "Mantarlar ağaçlara nasıl yardım eder?",
+        "options": [
+          "Yapraklarını temizleyerek",
+          "Daha fazla su ve mineral almalarını sağlayarak",
+          "Gövdelerini sarıp onları soğuktan ve rüzgârdan koruyarak",
+          "Tohumlarını taşıyarak"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Ağaç mantarla ne paylaşır?",
+        "options": [
+          "Ürettiği besini",
+          "Palamutlarını",
+          "Yağmur suyunu",
+          "Yapraklarını"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Alakargalar yeni meşelerin büyümesine nasıl katkı sağlar?",
+        "options": [
+          "Ağaçları sulayarak",
+          "Böcekleri yiyerek",
+          "Yere düşen yaprakları gagalarıyla parçalayarak",
+          "Bazı palamutları gömdükleri yerde bırakarak"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Metnin ana fikri nedir?",
+        "options": [
+          "Bir ormanda yalnızca büyük ağaçlar önemlidir",
+          "Kuşlar kışın ormandan ayrılır",
+          "Ormandaki canlılar birbirine bağlıdır",
+          "Mantarlar ağaçlara zarar verir"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "slug": "harita",
+    "version": 1,
+    "level": 2,
+    "region": 2,
+    "title": "Dedemin Haritası",
+    "text": "Yaz tatilinin ilk günü Mert, dedesinin çalışma masasında eski bir harita buldu. Kâğıdın kenarları sararmıştı. Haritada köyün deresi, değirmen ve büyük bir çınar ağacı vardı. Çınarın yanına kırmızı kalemle küçük bir yıldız çizilmişti.\n\nMert, kuzeni Zeynep'i çağırdı. İkisi önce dereyi buldu, sonra kıyı boyunca yürüdü. Ancak haritadaki değirmen yerinde yoktu. Mert geri dönmek istedi. Zeynep ise yerdeki düzgün taşları gösterdi. \"Değirmen yıkılmış olmalı. Bunlar onun duvarından kalmış,\" dedi.\n\nTaşların ilerisinde büyük çınarı gördüler. Ağacın kovuğunda teneke bir kutu vardı. Kutunun içinden altın değil, eski bir fotoğraf ve kısa bir not çıktı. Fotoğrafta iki çocuk çınarın önünde gülüyordu.\n\nAkşam kutuyu dedelerine götürdüler. Dedesi notu okuyunca gözleri doldu. \"Bunu kardeşimle saklamıştık,\" dedi. \"Bir gün yeniden bulacağımıza söz vermiştik.\" Mert o an, hazinenin neden parlamadığını anladı.",
+    "wordCount": 123,
+    "words": {
+      "sararmak": "Zamanla rengi sarıya dönmek",
+      "kovuk": "Ağaç gövdesindeki oyuk",
+      "teneke": "Kutu yapımında kullanılan ince metal",
+      "kıyı": "Suyun karayla birleştiği yer"
+    },
+    "ordering": [
+      "Mert eski bir harita buldu.",
+      "Zeynep değirmenin taşlarını gösterdi.",
+      "Ağacın kovuğunda bir kutu buldular.",
+      "Dedesi notu okuyup duygulandı."
+    ],
+    "questions": [
+      {
+        "prompt": "Kırmızı yıldız haritada neyin yanındaydı?",
+        "options": [
+          "Derenin",
+          "Çınar ağacının",
+          "Değirmenin",
+          "Köy evinin"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Zeynep değirmenin yıkıldığını nasıl anladı?",
+        "options": [
+          "Dedesi yola çıkmadan söylemişti",
+          "Haritada yazıyordu",
+          "Bir fotoğrafta gördü",
+          "Yerdeki düzgün taşlardan"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Kutunun içinde ne vardı?",
+        "options": [
+          "Fotoğraf ve not",
+          "Altın paralar",
+          "Başka bir harita",
+          "Kırmızı bir kalem"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Dedenin gözleri neden dolmuş olabilir?",
+        "options": [
+          "Çok sevdiği haritası yolda yırtıldığı için",
+          "Çocuklar geç kaldığı için",
+          "Kardeşiyle anısını hatırladığı için",
+          "Kutu boş olduğu için"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "slug": "yildiz",
+    "version": 1,
+    "level": 2,
+    "region": 3,
+    "title": "Yön Gösteren Yıldız",
+    "text": "Pusulanın bulunmadığı çağlarda denizciler geceleri yollarını nasıl buluyordu? Yardımcılarından biri gökyüzüydü. Kuzey Yarım Küre'de yaşayanlar için Kutup Yıldızı, kuzeyi gösteren güvenilir bir işaretti.\n\nGece boyunca yıldızlar gökyüzünde yer değiştiriyormuş gibi görünür. Bunun nedeni Dünya'nın kendi çevresinde dönmesidir. Kutup Yıldızı ise Dünya'nın dönme ekseninin kuzey ucunun gösterdiği noktaya çok yakındır. Bu yüzden neredeyse hiç kıpırdamaz.\n\nÇoğu insan onun gökyüzünün en parlak yıldızı olduğunu sanır. Bu doğru değildir; ondan daha parlak birçok yıldız vardır. Onu bulmak için önce cezveye benzeyen Büyük Ayı yıldız grubu aranır. Cezvenin ucundaki iki yıldızdan geçen çizgi uzatılınca Kutup Yıldızı'na ulaşılır.\n\nBugün telefonlarımız bize yolu gösteriyor. Yine de açık bir gecede başını kaldırıp kuzeyi kendin bulmak, çok eski bir bilgiyi yeniden kullanmak demektir.",
+    "wordCount": 115,
+    "words": {
+      "pusula": "Yön bulmaya yarayan araç",
+      "eksen": "Bir cismin çevresinde döndüğü düşünülen çizgi",
+      "güvenilir": "İnanılıp dayanılabilen",
+      "çağ": "Geçmişte uzun bir zaman dönemi"
+    },
+    "ordering": [
+      "Denizcilerin yıldızlardan yararlandığı anlatılır.",
+      "Kutup Yıldızı'nın neden kıpırdamadığı açıklanır.",
+      "Yıldızın nasıl bulunacağı tarif edilir.",
+      "Bugün telefon kullandığımız söylenir."
+    ],
+    "questions": [
+      {
+        "prompt": "Yıldızlar gece boyunca neden yer değiştiriyor gibi görünür?",
+        "options": [
+          "Rüzgâr estiği için",
+          "Dünya kendi çevresinde döndüğü için",
+          "Bulutlar onları gökyüzünde sürüklediği için",
+          "Ay onları çektiği için"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Kutup Yıldızı hakkında hangisi doğrudur?",
+        "options": [
+          "Gökyüzünün en parlak yıldızıdır",
+          "Yalnızca gündüz görünür",
+          "Her gece başka yöndedir",
+          "Neredeyse hiç kıpırdamaz"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Kutup Yıldızı'nı bulmak için önce ne aranır?",
+        "options": [
+          "Büyük Ayı",
+          "Ay",
+          "Güneş",
+          "Pusula"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Son paragrafta yazar ne demek istiyor?",
+        "options": [
+          "Telefonlar yön gösteremez",
+          "Geceleri tek başına dışarı çıkılmamalıdır",
+          "Eski bilgiler bugün de değerlidir",
+          "Yıldızlar artık görünmüyor"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "slug": "ruzgar",
+    "version": 1,
+    "level": 2,
+    "region": 4,
+    "title": "Rüzgâr Nereden Gelir?",
+    "text": "Rüzgârı göremeyiz ama yaptıklarını görürüz: Yapraklar hışırdar, çamaşırlar dalgalanır, bulutlar yer değiştirir. Peki hava neden hareket eder?\n\nGüneş yeryüzünün her yerini aynı ölçüde ısıtmaz. Yazın kumsalda yürürken kumun ayağını yaktığını, denizin ise serin kaldığını fark edersin. Sıcak karanın üstündeki hava ısınır ve yükselir. Denizin üstündeki serin hava da onun yerine doğru ilerler. Yüzünde hissettiğin tatlı esinti budur.\n\nBitkilerin bir bölümü rüzgârdan ustaca yararlanır. Karahindibanın tohumları, küçük şemsiyelere benzeyen tüyler taşır. Hafif bir esinti bile onları havalandırabilir. Böylece tohumlar ana bitkiden uzakta, yeni bir yerde filizlenme şansı bulur.\n\nİnsanlar da rüzgârı çok eskiden beri kullanır. Yelkenliler onunla yol almış, yel değirmenleri onunla tahıl öğütmüştür. Bugün dev rüzgâr türbinleri aynı gücü elektriğe dönüştürüyor.",
+    "wordCount": 111,
+    "words": {
+      "esinti": "Hafif rüzgâr",
+      "tahıl": "Buğday, arpa gibi taneli bitkiler",
+      "öğütmek": "Taneleri ezip un hâline getirmek",
+      "hışırdamak": "Yaprak ya da kâğıt gibi ses çıkarmak"
+    },
+    "ordering": [
+      "Rüzgârın görünmediği ama fark edildiği söylenir.",
+      "Sıcak havanın yükseldiği açıklanır.",
+      "Karahindiba tohumlarının uçuşu anlatılır.",
+      "İnsanların rüzgârı kullanması anlatılır."
+    ],
+    "questions": [
+      {
+        "prompt": "Yazın denizden karaya doğru esintinin nedeni nedir?",
+        "options": [
+          "Büyük dalgaların kıyıya çarparken havayı karaya doğru itmesi",
+          "Bulutların alçalması",
+          "Isınan havanın yükselmesi ve yerine serin havanın gelmesi",
+          "Kumun soğuması"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Karahindiba tohumları neye benzetilmiştir?",
+        "options": [
+          "Küçük şemsiyelere",
+          "Yelkenlilere",
+          "Bulutlara",
+          "Değirmenlere"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Tohumların uzağa taşınması bitkiye ne sağlar?",
+        "options": [
+          "Daha çabuk kurumasını",
+          "Yeni yerlerde büyüme şansını",
+          "Yaz boyunca güneşten korunmasını",
+          "Renginin değişmesini"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Metnin son paragrafı neyi anlatır?",
+        "options": [
+          "Rüzgârın zararlarını",
+          "Elektriğin ilk kez nasıl bulunduğunu ve yayıldığını",
+          "Yelkenlilerin yapımını",
+          "İnsanların rüzgârdan nasıl yararlandığını"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "slug": "penguen",
+    "version": 1,
+    "level": 2,
+    "region": 5,
+    "title": "Penguenlerin Nöbeti",
+    "text": "Antarktika'da kış, dünyanın en zorlu mevsimlerinden biridir. Güneş haftalarca görünmez, rüzgâr kar tanelerini savurur. Canlıların çoğu bu dönemde kıyıdan uzaklaşır. İmparator penguenler ise tam da bu zamanda yavru büyütmeye başlar.\n\nDişi penguen tek bir yumurta bırakır ve beslenmek için denize gider. Yumurtaya baba bakar. Onu ayaklarının üstünde tutar, karnındaki kalın deri kıvrımıyla örter. Yumurta buza değerse çok kısa sürede donabilir. Baba yaklaşık iki ay boyunca hiçbir şey yemeden bekler.\n\nBabalar soğuğa tek başına karşı koymaz. Yüzlercesi yan yana gelip sıkışık bir küme oluşturur. Kümenin ortası sıcak, kenarı ise çok soğuktur. Penguenler küçük adımlarla sürekli yer değiştirir. Böylece dışarıda kalanlar da zamanla içeriye girip ısınır.\n\nYavrular yumurtadan çıkarken anneler denizden döner. Binlerce penguenin arasında eşlerini seslerinden tanırlar. Artık karnını doyurma sırası babadadır.",
+    "wordCount": 121,
+    "words": {
+      "küme": "Bir araya gelmiş topluluk",
+      "kıvrım": "Kat kat duran bölüm",
+      "savurmak": "Havaya atıp dağıtmak",
+      "zorlu": "Güçlüklerle dolu"
+    },
+    "ordering": [
+      "Antarktika'nın kışı tanıtılır.",
+      "Dişi yumurtayı bırakıp denize gider.",
+      "Babalar küme olup ısınır.",
+      "Anneler denizden döner."
+    ],
+    "questions": [
+      {
+        "prompt": "Yumurtaya kim bakar?",
+        "options": [
+          "Dişi penguen",
+          "Genç penguenler",
+          "Bütün küme",
+          "Baba penguen"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Yumurta neden ayakların üstünde tutulur?",
+        "options": [
+          "Daha iyi görünsün diye",
+          "Buza değip donmasın diye",
+          "Kuşlar görüp kaçırmasın diye",
+          "Kolay taşınsın diye"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Penguenler kümede neden yer değiştirir?",
+        "options": [
+          "Herkes ısınabilsin diye",
+          "Yiyecek bulmak için",
+          "Yarış yapmak için",
+          "Uyumamak için"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Bu metinden en iyi hangi sonuç çıkarılır?",
+        "options": [
+          "Penguenler soğuktan etkilenmez",
+          "Her penguen kışın kümeden ayrılınca çok daha kolay ısınır",
+          "Dayanışma zor koşullarda hayatta kalmayı kolaylaştırır",
+          "Antarktika'da yaz yoktur"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "slug": "zaman",
+    "version": 1,
+    "level": 2,
+    "region": 6,
+    "title": "Zamanı Yakalamak",
+    "text": "Bugün saatin kaç olduğunu öğrenmek için bir ekrana bakmak yeterli. Binlerce yıl önce ise insanlar zamanı gökyüzünden okurdu. Yere dikilen bir çubuğun gölgesi gün boyunca yer değiştirir. Bu gölgeyi izleyerek çalışan araca güneş saati denir.\n\nGüneş saatinin önemli bir kusuru vardı: Geceleri ve bulutlu günlerde işe yaramazdı. Bu yüzden su saatleri yapıldı. Bir kaptan diğerine düzenli akan su, geçen süreyi gösteriyordu. Ancak çok soğuk havada su donabiliyordu.\n\nKum saatinde ise donacak su yoktu. Kum, iki cam bölmeyi birleştiren dar boğazdan akardı. Sarsıntıdan da az etkilendiği için gemilerde kullanıldı. Yine de biri onu sürekli izlemeli ve kum bitince ters çevirmeliydi.\n\nOn yedinci yüzyılda sarkaçlı saatler yapıldı. Sarkacın düzenli salınımı, zamanı öncekilerden çok daha doğru ölçmeyi sağladı. Her yeni saat, bir öncekinin eksiğini gidermeye çalışan meraklı insanların eseriydi.",
+    "wordCount": 126,
+    "words": {
+      "kusur": "Eksiklik, hata",
+      "sarsıntı": "Birden ve güçlü biçimde sallanma",
+      "sarkaç": "Asılı durup düzenli sallanan ağırlık",
+      "bölme": "Bir şeyin ayrılmış parçalarından her biri"
+    },
+    "ordering": [
+      "Güneş saatinin çalışması anlatılır.",
+      "Su saatinin yapılma nedeni açıklanır.",
+      "Kum saatinin gemilerde kullanıldığı söylenir.",
+      "Sarkaçlı saatten söz edilir."
+    ],
+    "questions": [
+      {
+        "prompt": "Güneş saati neye bakılarak okunur?",
+        "options": [
+          "Gölgenin yerine",
+          "Suyun rengine",
+          "Kumun miktarına",
+          "Yıldızların parlaklığına"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Su saatinin sorunu neydi?",
+        "options": [
+          "Çok ses çıkarması",
+          "Yalnızca güneşli günlerde çalışması",
+          "Çok soğukta suyun donabilmesi",
+          "Gölge istemesi"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Kum saati neden gemilere uygundu?",
+        "options": [
+          "Çok büyük olduğu için",
+          "Sarsıntıdan az etkilendiği için",
+          "Kendi kendine döndüğü için",
+          "Geceleri parladığı için"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Metnin ana fikri nedir?",
+        "options": [
+          "Eski saatler daha güzeldi",
+          "Saatler gemilerde bulundu",
+          "Eski saatlerin hepsi bugünkü saatlerden daha doğru çalışırdı",
+          "Yeni buluşlar önceki araçların eksiklerini gidermeye çalışır"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "slug": "uyku",
+    "version": 1,
+    "level": 3,
+    "region": 1,
+    "title": "Uyurken Çalışan Beyin",
+    "text": "Uykuyu çoğu zaman günün boşa geçen bölümü gibi düşünürüz. Vücut hareketsizdir, gözler kapalıdır ve dışarıdan bakıldığında hiçbir şey olmuyor gibidir. Oysa uyku sırasında beyin etkin kalır ve gün içinde edinilen bilgilerin işlenmesinde önemli bir rol oynar.\n\nÖğrendiğimiz bir bilgi ilk anda kırılgandır; kolayca unutulabilir veya başka bilgilerle karışabilir. Araştırmalar, uykunun bazı anıların güçlenmesine katkıda bulunduğunu gösteriyor. Bu nedenle sınavdan önceki gece hiç uyumadan çalışmak, kazanılan birkaç saate karşılık hatırlamayı ve dikkati zorlaştırabilir.\n\nUyku tek bir düz çizgi gibi ilerlemez. Gece boyunca farklı evrelerden oluşan döngüler birbirini izler. Derin uyku gecenin ilk yarısında daha fazla yer tutarken rüyaların yoğun olduğu REM evresi sabaha doğru uzar. Uykuyu birkaç saat kısaltmak, bu yüzden bütün evreleri aynı oranda azaltmaz.\n\nElbette uyku, çalışmanın yerine geçmez: Hiç karşılaşmadığımız bir konuyu uyuyarak öğrenemeyiz. Daha makul olan, çalışmayı günlere yaymak ve düzenli uyumaktır. İyi bir gece uykusu, öğrenmeye verilen bir ara olmaktan çok, öğrenmenin sessiz devamı sayılabilir.",
+    "wordCount": 149,
+    "words": {
+      "evre": "Bir sürecin bölümlerinden her biri",
+      "kırılgan": "Kolayca bozulabilen",
+      "döngü": "Belli bir sırayla yinelenen süreç",
+      "makul": "Akla uygun, ölçülü"
+    },
+    "ordering": [
+      "Uykunun boşa geçen zaman sanıldığı söylenir.",
+      "Uykunun bazı anıları güçlendirdiği anlatılır.",
+      "Uykunun evreleri açıklanır.",
+      "Çalışmayı günlere yaymak önerilir."
+    ],
+    "questions": [
+      {
+        "prompt": "Metne göre yeni öğrenilen bir bilgi ilk anda nasıldır?",
+        "options": [
+          "Kalıcıdır",
+          "Kırılgandır",
+          "Değiştirilemez",
+          "Yalnızca rüyada hatırlanır"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "REM evresi gecenin hangi bölümünde uzar?",
+        "options": [
+          "İlk saatinde",
+          "Derin uykudan hemen önce",
+          "Sabaha doğru",
+          "Her bölümünde eşittir"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Yazar sınavdan önce uykusuz çalışmayı neden sorunlu bulur?",
+        "options": [
+          "Hatırlamayı ve dikkati zorlaştırabildiği için",
+          "Çalışmak her zaman gereksiz olduğu için",
+          "Sınavların çoğu sabah erken saatte yapıldığı için",
+          "Rüya görmeyi artırdığı için"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Yazarın temel görüşü hangisidir?",
+        "options": [
+          "Uyku çalışmanın yerini tutar",
+          "Uyku sırasında beyin tamamen durur",
+          "Derin uyku gereksizdir",
+          "Uyku öğrenme sürecini destekler"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "slug": "sehir",
+    "version": 1,
+    "level": 3,
+    "region": 2,
+    "title": "Sessiz Sokak Deneyi",
+    "text": "Küçük bir kentin belediyesi, çarşıdaki en kalabalık sokağı bir aylığına araç trafiğine kapatmaya karar verdi. Amaç, gürültüyü azaltmak ve yayalara daha geniş bir alan açmaktı. Karar duyurulduğunda esnafın bir bölümü itiraz etti. Onlara göre müşteriler dükkânların önüne arabayla gelemezse alışveriş azalacaktı.\n\nİlk hafta kaygılar haklı görünüyordu. Alışkanlıkları bozulan sürücüler çevredeki sokaklarda sıkışıklık yarattı, bazı dükkânlar daha az satış yaptı. Belediye uygulamadan vazgeçmek yerine sokağın iki ucuna yönlendirme tabelaları koydu, yük araçlarına da sabah erken saatlerde giriş izni verdi.\n\nÜçüncü haftada görüntü değişti. Aileler sokakta daha uzun kalıyor, kafeler dışarıya masa koyuyordu. Yine de herkes aynı ölçüde memnun değildi: Kafelerin geliri artarken ağır ürün satan bir mobilyacı müşteri kaybettiğini söylüyordu.\n\nAyın sonunda belediye tek bir \"başarılı\" ya da \"başarısız\" sonucu açıklamadı. Bunun yerine ölçümleri ve şikâyetleri birlikte yayımladı, sokağın yalnızca hafta sonları kapatılmasını önerdi. Deney, bir kararın değerinin sadece kimlere yaradığına değil, kimleri zorladığına da bakılarak anlaşılabileceğini gösterdi.",
+    "wordCount": 147,
+    "words": {
+      "esnaf": "Küçük ölçekli ticaret ya da zanaatla uğraşanlar",
+      "itiraz etmek": "Bir karara karşı çıkmak",
+      "uygulama": "Bir kararı hayata geçirme işi",
+      "yaya": "Yürüyerek giden kişi"
+    },
+    "ordering": [
+      "Belediye sokağı araçlara kapatma kararı aldı.",
+      "Çevre sokaklarda sıkışıklık oldu.",
+      "Kafeler dışarıya masa koydu.",
+      "Sokağın hafta sonları kapatılması önerildi."
+    ],
+    "questions": [
+      {
+        "prompt": "Esnafın bir bölümü karara neden itiraz etti?",
+        "options": [
+          "Gürültünün artacağını düşündüğü için",
+          "Sokağın bakım masrafını ödemek istemediği için",
+          "Müşteri kaybedeceğinden kaygılandığı için",
+          "Tabelaları beğenmediği için"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Belediye ilk haftadaki sorunlara nasıl karşılık verdi?",
+        "options": [
+          "Uygulamada düzenleme yaparak",
+          "Deneyi hemen bitirerek",
+          "Dükkânları kapatarak",
+          "Şikâyetleri gizleyerek"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Mobilyacı örneği metinde neyi göstermek için verilmiştir?",
+        "options": [
+          "Kafelerin zarar ettiğini",
+          "Kararın herkesi aynı biçimde etkilemediğini",
+          "Mobilya fiyatlarının kafelerden çok arttığını",
+          "Sokağın küçük olduğunu"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Metinden hangi sonuç çıkarılabilir?",
+        "options": [
+          "Her sokak trafiğe kapatılmalıdır",
+          "Deneyler zaman kaybıdır",
+          "Esnafın itiraz ettiği hiçbir karar uygulanmamalıdır",
+          "Kararlar farklı etkileriyle birlikte değerlendirilmelidir"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "slug": "isik",
+    "version": 1,
+    "level": 3,
+    "region": 3,
+    "title": "Karanlığı Kaybetmek",
+    "text": "Büyük bir kentte gece gökyüzüne bakan biri çoğu zaman yalnızca birkaç yıldız görür. Yıldızlar sönmemiştir; kentin ışıkları gökyüzünü aydınlattığı için silik olanlar seçilemez. İnsan kaynaklı gereksiz ya da yanlış yönlendirilmiş ışığın yarattığı bu duruma ışık kirliliği denir.\n\nSorun yalnızca gökbilimcileri ilgilendirmez. Geceleri göç eden bazı kuşlar parlak yapılara yönelip yollarını şaşırabilir. Kumsalda yumurtadan çıkan deniz kaplumbağası yavruları da doğal koşullarda daha aydınlık olan deniz ufkuna ilerler. Kıyıdaki lambalar onları denizin ters yönüne çekebilir.\n\nAydınlatmadan bütünüyle vazgeçmek gerçekçi değildir, çünkü ışık hareket etmeyi kolaylaştırır ve insanlara güven verir. Ancak daha çok ışık her zaman daha iyi görmek anlamına gelmez. Göze doğrudan gelen güçlü bir lamba, çevresindeki karanlık alanları fark etmeyi zorlaştırabilir.\n\nÇözümlerin bir bölümü şaşırtıcı ölçüde basittir: Işığı yere yöneltmek, gereğinden parlak lamba kullanmamak ve ihtiyaç olmadığında söndürmek. Başka birçok kirlilik türünün tersine, fazla ışık kaynağı kapatıldığında ortamda birikip kalmaz.",
+    "wordCount": 139,
+    "words": {
+      "silik": "Belirsiz, zor seçilen",
+      "göç etmek": "Mevsime göre başka bir bölgeye gitmek",
+      "ufuk": "Gökle yerin birleşiyor gibi göründüğü çizgi",
+      "yöneltmek": "Belli bir tarafa doğru çevirmek"
+    },
+    "ordering": [
+      "Işık kirliliğinin ne olduğu açıklanır.",
+      "Kuşların ve kaplumbağaların etkilenmesi anlatılır.",
+      "Fazla ışığın görmeyi zorlaştırabileceği söylenir.",
+      "Basit çözümler sıralanır."
+    ],
+    "questions": [
+      {
+        "prompt": "Kentte az yıldız görülmesinin nedeni nedir?",
+        "options": [
+          "Yıldızların sönmesi",
+          "Kent ışıklarının gökyüzünü aydınlatması",
+          "Yüksek binaların gökyüzünü tamamen kapatması",
+          "Ay'ın uzaklaşması"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Kıyıdaki lambalar kaplumbağa yavrularını nasıl etkileyebilir?",
+        "options": [
+          "Daha hızlı büyütür",
+          "Yumurtada tutar",
+          "Denizin ters yönüne çeker",
+          "Uyutur"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Yazarın aydınlatma konusundaki tutumu hangisidir?",
+        "options": [
+          "Ölçülü ve doğru kullanılmalıdır",
+          "Tamamen yasaklanmalıdır",
+          "Olabildiğince artırılmalıdır",
+          "Yalnızca kıyılarda kullanılmalıdır"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Işık kirliliğini birçok kirlilikten ayıran özellik nedir?",
+        "options": [
+          "Canlıları etkilememesi",
+          "Yalnızca küçük köylerde ve kıyılarda görülmesi",
+          "Ölçülememesi",
+          "Kaynak kapatılınca birikip kalmaması"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "slug": "turbin",
+    "version": 1,
+    "level": 3,
+    "region": 4,
+    "title": "Rüzgârla Pazarlık",
+    "text": "Bir tepeye dizilmiş rüzgâr türbinleri uzaktan ağır ağır dönüyor gibi görünür. Oysa büyük bir türbinin kanat ucu, saatte iki yüz kilometreyi aşan bir hızla hareket edebilir. Kanatların topladığı enerji bir üretece aktarılır ve elektriğe dönüşür.\n\nRüzgârın hızı bu işte belirleyicidir. Hız iki katına çıktığında rüzgârın taşıdığı güç iki değil, yaklaşık sekiz katına çıkar. Bu nedenle türbinin nereye kurulacağı, kaç tane kurulacağı kadar önemlidir. Buna karşılık fırtınada türbinler, zarar görmemek için durdurulur.\n\nRüzgârın en büyük üstünlüğü, elektrik üretirken yakıt tüketmemesidir. En büyük zorluğu ise istendiği anda esmemesidir. Elektrik şebekesinde üretimle tüketimin her an dengede tutulması gerekir. Rüzgâr dindiğinde açığı depolanan enerji ya da başka santraller kapatır.\n\nTürbinlerin çevreye etkisi de yok sayılamaz. Yanlış yere kurulan bir türbin kuşların ve yarasaların yolunu kesebilir, yakındaki insanları gürültüsüyle rahatsız edebilir. Dolayısıyla soru yalnızca \"Rüzgâr enerjisi iyi mi?\" değil, \"Nerede, nasıl ve neyle birlikte?\" olmalıdır.",
+    "wordCount": 140,
+    "words": {
+      "şebeke": "Birbirine bağlı hatlardan oluşan dağıtım ağı",
+      "santral": "Elektrik üretilen tesis",
+      "belirleyici": "Sonucu en çok etkileyen",
+      "tüketim": "Kullanıp harcama"
+    },
+    "ordering": [
+      "Türbin kanatlarının hızı anlatılır.",
+      "Rüzgâr hızının güce etkisi açıklanır.",
+      "Üretim ve tüketim dengesinden söz edilir.",
+      "Kuşlara ve insanlara etkisi tartışılır."
+    ],
+    "questions": [
+      {
+        "prompt": "Rüzgârın hızı iki katına çıkınca taşıdığı güç ne olur?",
+        "options": [
+          "Değişmez",
+          "İki katına çıkar",
+          "Dört katına çıkar",
+          "Yaklaşık sekiz katına çıkar"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Türbinler fırtınada neden durdurulur?",
+        "options": [
+          "Zarar görmemeleri için",
+          "Elektrik gerekmediği için",
+          "Rüzgâr yetersiz olduğu için",
+          "Kuşlar uyuduğu için"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Metne göre rüzgâr enerjisinin en büyük zorluğu nedir?",
+        "options": [
+          "Çok yakıt tüketmesi",
+          "İstendiği anda esmemesi",
+          "Yalnızca denizde kullanılması",
+          "Depolanamayacak kadar az olması"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Yazarın yaklaşımı nasıldır?",
+        "options": [
+          "Türbinlere bütünüyle karşıdır",
+          "Sorunlardan hiç söz etmeden türbinleri över",
+          "Yararları ve sorunları birlikte değerlendirir",
+          "Yalnızca maliyetle ilgilenir"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "slug": "buz",
+    "version": 1,
+    "level": 3,
+    "region": 5,
+    "title": "Buzun Hafızası",
+    "text": "Antarktika'nın ortasına yağan kar, yazın bile erimez. Her yıl yağan kar bir öncekinin üstüne birikir ve alttaki katmanları sıkıştırır. Kar taneleri zamanla buza dönüşürken aralarındaki havanın bir bölümü de küçük kabarcıklar hâlinde hapsolur.\n\nBilim insanları bu buzu özel matkaplarla delerek uzun silindirler çıkarır. Buz karotu denen bu örneklerde derine inmek, geçmişe gitmek demektir. Antarktika'dan çıkarılan karotlar sayesinde yaklaşık sekiz yüz bin yıl öncesinin havası incelenebilmiştir.\n\nKabarcıklar, o dönemde atmosferde ne kadar karbondioksit bulunduğunu doğrudan ölçmeyi sağlar. Buzun kimyasal yapısı sıcaklık hakkında ipuçları verir. İnce bir kül tabakası ise çok uzaklardaki bir yanardağ patlamasının izi olabilir.\n\nBu arşivin okunması sabır ister. Örnekler erimeden taşınmalı, dışarıdaki havayla karışmamalıdır. Elde edilen sonuçlar ayrıca başka yerlerden alınan karotlarla karşılaştırılır. Tek bir buz parçası ilginç bir hikâye anlatır; aynı hikâyeyi birçok parça anlattığında ise elimizde güçlü bir kanıt olur.",
+    "wordCount": 134,
+    "words": {
+      "katman": "Üst üste duran tabakalardan her biri",
+      "atmosfer": "Dünya'yı saran hava",
+      "arşiv": "Geçmişe ait kayıtların saklandığı yer",
+      "kanıt": "Bir şeyin doğru olduğunu gösteren bulgu"
+    },
+    "ordering": [
+      "Karın buza dönüşmesi anlatılır.",
+      "Buzun matkapla çıkarılması anlatılır.",
+      "Kabarcıkların neyi gösterdiği açıklanır.",
+      "Sonuçların karşılaştırılması gerektiği söylenir."
+    ],
+    "questions": [
+      {
+        "prompt": "Buz kabarcıklarının içinde ne bulunur?",
+        "options": [
+          "Deniz suyu",
+          "Yanardağ külü",
+          "Geçmişten kalan hava",
+          "Taze kar"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Derindeki buz yüzeydekine göre nasıldır?",
+        "options": [
+          "Daha eskidir",
+          "Daha yenidir",
+          "Daha sıcaktır",
+          "Aynı yaştadır"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Kül tabakası neyin göstergesi olabilir?",
+        "options": [
+          "Bir orman yolunun",
+          "Bir yanardağ patlamasının",
+          "Bölgede yaşamış bir deniz canlısının",
+          "Bir matkap arızasının"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Sonuçlar neden başka karotlarla karşılaştırılır?",
+        "options": [
+          "Daha hızlı erisin diye",
+          "Örnekler güzel görünsün diye",
+          "Maliyet artsın diye",
+          "Kanıt güçlensin diye"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "slug": "kule",
+    "version": 1,
+    "level": 3,
+    "region": 6,
+    "title": "Saat Kulesi",
+    "text": "Kasabanın saat kulesi kırk yıldır beş dakika geri kalıyordu. Bunu herkes biliyor, kimse önemsemiyordu. Fırıncı dükkânını ona göre açıyor, öğrenciler derse ona göre koşuyordu. Kasabalılar bu farka kendi aralarında \"bizim beş dakikamız\" diyordu.\n\nYeni gelen saat ustası Selin, kuleye çıkınca arızayı hemen buldu: Aşınmış küçük bir dişli. Bir öğleden sonra onu değiştirdi ve saati doğru zamana ayarladı. Teşekkür bekliyordu. Ertesi sabah ise fırının önünde kapalı kapıya bakan bir kalabalık vardı, okul zili boş bahçede çalmıştı.\n\nBelediye toplantısında kimileri eski saatin geri getirilmesini istedi. Selin onları sonuna kadar dinledi. \"Yanlış bir saati düzelttim,\" dedi, \"ama onun çevresinde kurulmuş bir düzen olduğunu size sormayı unuttum.\"\n\nSonunda bir yol buldular. Kule doğru zamanı gösterecekti; fakat her akşam, gün biterken çanı beş dakika geç çalacaktı. Yabancılar bunu bir hata sandı. Kasabalılar ise çanı duyduklarında başlarını kaldırıp gülümsedi.",
+    "wordCount": 133,
+    "words": {
+      "aşınmak": "Kullanıla kullanıla incelmek, yıpranmak",
+      "dişli": "Kenarındaki çıkıntılarla başka bir çarkı döndüren parça",
+      "arıza": "Çalışmayı aksatan bozukluk",
+      "önemsemek": "Değer verip üzerinde durmak"
+    },
+    "ordering": [
+      "Kasabalılar geri kalan saate alışmıştı.",
+      "Selin dişliyi değiştirdi.",
+      "Belediyede toplantı yapıldı.",
+      "Çanın beş dakika geç çalmasına karar verildi."
+    ],
+    "questions": [
+      {
+        "prompt": "Saatin geri kalmasına ne yol açıyordu?",
+        "options": [
+          "Güçlü rüzgâr",
+          "Aşınmış bir dişli",
+          "Fırıncının isteği",
+          "Çanın ağırlığı"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Onarımın ertesi sabahı neden karışıklık çıktı?",
+        "options": [
+          "Kule yıkıldığı için",
+          "Selin kasabadan ayrıldığı için",
+          "Okul haber verilmeden bir günlüğüne tatil edildiği için",
+          "Herkes düzenini eski saate göre kurduğu için"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Selin toplantıda neyi kabul etti?",
+        "options": [
+          "Değişiklikten önce insanlara sormadığını",
+          "Saati onarırken önemli bir parçayı kırdığını",
+          "Dişliyi kaybettiğini",
+          "Kasabayı sevmediğini"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Çanın geç çalması kasabalılar için ne anlam taşıyordu?",
+        "options": [
+          "Yeni bir arızayı",
+          "Okulda derslerin başladığını bildiren bir işareti",
+          "Ortak geçmişlerinden bir hatırayı",
+          "Yabancılara bir uyarıyı"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "slug": "yagmur",
+    "version": 1,
+    "level": 1,
+    "region": null,
+    "title": "Yağmurlu Gün",
+    "text": "Elif sabah erkenden uyandı. Bugün parka gidecekti. Perdeyi açınca yüzü asıldı. Dışarıda yağmur yağıyordu.\n\nAnnesi, \"Yağmur dinene kadar evde oynayalım,\" dedi. Elif eski gazeteleri buldu. Gazetelerden üç küçük gemi yaptı. Gemilerden birini kırmızıya boyadı.\n\nÖğleden sonra yağmur durdu. Elif çizmelerini giydi ve annesiyle bahçeye çıktı. Yolun kenarında büyük bir su birikintisi vardı. Elif gemilerini suya bıraktı. Hafif bir rüzgâr esti. Kırmızı gemi öne geçti ve karşı kıyıya ilk o ulaştı.\n\nElif güldü. \"İyi ki yağmur yağmış,\" dedi. \"Yoksa gemilerimi yüzdüremezdim.\" O gece yatağına yatınca yine yağmur yağmasını diledi.",
+    "wordCount": 88,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Elif sabah neden üzüldü?",
+        "options": [
+          "Gemileri kaybolmuştu",
+          "Yağmur yağıyordu",
+          "Annesi evde yoktu"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Elif gemileri hangi malzemeyle yaptı?",
+        "options": [
+          "Eski gazeteyle",
+          "İnce tahtalarla",
+          "Kuru yapraklarla"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Elif günün sonunda yağmur için ne düşündü?",
+        "options": [
+          "Bir daha yağmasın istedi",
+          "Yağmurdan korktu",
+          "Yağdığına sevindi"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "slug": "karinca",
+    "version": 1,
+    "level": 1,
+    "region": null,
+    "title": "Çalışkan Karıncalar",
+    "text": "Ali bahçede oturuyordu. Elindeki ekmekten bir parça yere düştü. Biraz sonra küçük bir karınca geldi. Ekmeğin çevresinde dolaştı, sonra hızla uzaklaştı.\n\nAli merak etti ve bekledi. Çok geçmeden karınca geri döndü. Bu kez yalnız değildi. Arkasında uzun bir karınca sırası vardı.\n\nKarıncalar yürürken yere koku bırakır. Arkadaşları bu kokuyu izler ve yiyeceği bulur. Böylece yollarını kaybetmezler.\n\nEkmek parçası karıncalar için çok büyüktü. Bir karınca onu tek başına taşıyamadı. Sonra birçok karınca ekmeği birlikte tuttu. Ekmek yavaş yavaş yuvaya doğru gitti.\n\nAli onları uzun süre izledi. Akşam babasına, \"Karıncalar küçük ama birlikte çok güçlü,\" dedi.",
+    "wordCount": 94,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Karıncalar yiyeceğin yolunu nasıl bulur?",
+        "options": [
+          "Kuşları izleyerek",
+          "Yerdeki kokuyu izleyerek",
+          "Güneşe bakarak"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "İlk karınca uzaklaşınca ne oldu?",
+        "options": [
+          "Arkadaşlarıyla geri döndü",
+          "Bir daha gelmedi",
+          "Ali onu yakaladı"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Bu metin en çok neyi anlatıyor?",
+        "options": [
+          "Ekmek yapmayı",
+          "Bahçeyi temiz tutmanın önemini",
+          "Birlikte çalışmanın gücünü"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "slug": "fener",
+    "version": 1,
+    "level": 1,
+    "region": null,
+    "title": "Işıklar Sönünce",
+    "text": "Akşam yemeğinden sonra evin ışıkları birden söndü. Ece biraz korktu ve ağabeyi Mert'in elini tuttu. Pencereden baktılar. Sokaktaki bütün evler karanlıktı.\n\nBabası çekmeceden bir el feneri çıkardı. Feneri yakınca odanın duvarı aydınlandı. Mert ellerini ışığın önünde birleştirdi. Duvarda kocaman bir kuş belirdi.\n\nEce çok şaşırdı. O da ellerini kaldırdı. Parmaklarını oynatınca duvarda uzun kulaklı bir tavşan zıpladı. Sonra birlikte bir masal uydurdular. Masalda kuş, kaybolan tavşana evinin yolunu gösterdi.\n\nTam masal biterken ışıklar geri geldi. Babası feneri kapatmak istedi. Ece, \"Biraz daha karanlıkta kalalım,\" dedi. Artık hiç korkmuyordu.",
+    "wordCount": 88,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Babası çekmeceden ne çıkardı?",
+        "options": [
+          "Bir mum",
+          "Bir kitap",
+          "Bir el feneri"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Ece duvarda hangi hayvanı yaptı?",
+        "options": [
+          "Tavşan",
+          "Kuş",
+          "Köpek"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Ece sonunda neden karanlıkta kalmak istedi?",
+        "options": [
+          "Uykusu geldiği için",
+          "Oyunu sevdiği için",
+          "Feneri bozulduğu için"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "slug": "ekmek",
+    "version": 1,
+    "level": 1,
+    "region": null,
+    "title": "Fırında Bir Sabah",
+    "text": "Deniz'in dedesi fırıncıydı. Deniz bir sabah onunla fırına gitti. Hava daha karanlıktı. Sokakta kimse yoktu ama fırının ışığı yanıyordu.\n\nDedesi önce un, su, tuz ve maya karıştırdı. Sonra hamuru yoğurdu. Üstünü temiz bir bezle örttü. \"Şimdi bekleyeceğiz,\" dedi. Deniz beklemeyi pek sevmiyordu. Yine de sandalyeye oturdu.\n\nBir süre sonra dedesi bezi kaldırdı. Hamur iki katına çıkmıştı! Dedesi, \"Bunu maya yaptı,\" diye anlattı. \"Maya hamurun içine küçük hava kabarcıkları doldurur.\"\n\nEkmekler pişince her yer güzel koktu. Deniz ilk ekmeği komşuları Ayşe Teyze'ye götürdü. Ekmek hâlâ sıcacıktı.",
+    "wordCount": 85,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Dedesi hamurun üstünü neyle örttü?",
+        "options": [
+          "Bezle",
+          "Tabakla",
+          "Kâğıtla"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Hamur neden büyüdü?",
+        "options": [
+          "Deniz hamura daha çok su eklediği için",
+          "Fırında piştiği için",
+          "Maya içini havayla doldurduğu için"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Deniz ilk ekmeği ne yaptı?",
+        "options": [
+          "Evde sakladı",
+          "Komşusuna götürdü",
+          "Kuşlara verdi"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "slug": "golge",
+    "version": 1,
+    "level": 1,
+    "region": null,
+    "title": "Gölgem Nerede?",
+    "text": "Kerem sabah okula yürüyordu. Yerde uzun bir gölge gördü. Gölge, Kerem'den çok daha uzundu. Kerem kolunu kaldırdı, gölge de kolunu kaldırdı.\n\nÖğle arasında bahçeye çıktı. Gölgesini aradı ve şaşırdı. Gölgesi küçücük olmuştu! Öğretmenine, \"Gölgem neden kısaldı?\" diye sordu.\n\nÖğretmeni gökyüzünü gösterdi. \"Sabah güneş alçaktaydı,\" dedi. \"O zaman gölgeler uzun olur. Şimdi güneş yükseldi. Bu yüzden gölgeler kısaldı.\"\n\nKerem okuldan çıkarken yine yere baktı. Güneş alçalmıştı ve gölgesi yeniden uzamıştı. Sonra önünden bir bulut geçti. Gölge bir anda kayboldu. Kerem bulutun gitmesini bekledi ve gölgesine el salladı.",
+    "wordCount": 86,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Kerem'in gölgesi ne zaman kısaydı?",
+        "options": [
+          "Sabah",
+          "Öğle",
+          "Okul çıkışı"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Güneş alçakta olunca gölgeler nasıl olur?",
+        "options": [
+          "Uzun",
+          "Kısa",
+          "Renkli"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Gölge sonunda neden kayboldu?",
+        "options": [
+          "Kerem eve girdi",
+          "Güneş battı",
+          "Güneşin önüne bulut geldi"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "slug": "kopru",
+    "version": 1,
+    "level": 1,
+    "region": null,
+    "title": "Derenin Üstündeki Köprü",
+    "text": "Köyün yanından küçük bir dere akardı. Zeynep derenin bir yanında, Umut öbür yanında otururdu. İki arkadaş her gün birbirine el sallardı. Ama yan yana oynayamazlardı. Çünkü köprü çok uzaktaydı.\n\nBir gün fırtına çıktı ve büyük bir ağaç devrildi. Ağaç tam derenin üstüne düştü. Zeynep hemen ağaca çıkmak istedi. Annesi onu durdurdu. \"Islak ağaç kayar,\" dedi. \"Önce güvenli olmalı.\"\n\nKöylüler toplandı. Ağacın üstünü düzelttiler. İki yanına sağlam birer korkuluk yaptılar. İki gün sonra yeni köprü hazırdı.\n\nKöprüden ilk geçen Zeynep oldu. Umut onu ortada karşıladı. O günden sonra her gün birlikte oynadılar.",
+    "wordCount": 91,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Ağaç neden devrildi?",
+        "options": [
+          "Köylüler kestiği için",
+          "Fırtına çıktığı için",
+          "Çok yaşlı olduğu için"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Annesi Zeynep'i neden durdurdu?",
+        "options": [
+          "Okula geç kalmalarından korktuğu için",
+          "Umut evde olmadığı için",
+          "Islak ağaç kaygan olduğu için"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Köylüler köprünün yanlarına ne yaptı?",
+        "options": [
+          "Korkuluk",
+          "Çiçeklik",
+          "Bank"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "slug": "kale",
+    "version": 1,
+    "level": 1,
+    "region": null,
+    "title": "Kutudan Kale",
+    "text": "Can'ların evine yeni bir buzdolabı geldi. Buzdolabının kutusu çok büyüktü. Babası kutuyu geri dönüşüme götürecekti. Can, \"Önce ben kullanabilir miyim?\" diye sordu. Babası kabul etti.\n\nCan kutuyu odasının ortasına koydu. Babası kutuya bir kapı ve iki pencere kesti. Can duvarlara gri taşlar çizdi. Kardeşi Nil de en üste sarı bir bayrak yapıştırdı. Artık kocaman bir kaleleri vardı.\n\nBütün hafta kalede oynadılar. Bir gün kral, bir gün ejderha oldular. Sonunda kutu yıprandı ve yan yattı.\n\nCan biraz üzüldü ama kutuyu babasıyla geri dönüşüme götürdü. Babası, \"Bundan yeni bir kutu yapılacak,\" dedi. Can gülümsedi. \"Belki o da kale olur,\" dedi.",
+    "wordCount": 98,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Kutunun içinden ne çıkmıştı?",
+        "options": [
+          "Televizyon",
+          "Bisiklet",
+          "Buzdolabı"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Kaleye bayrağı kim yapıştırdı?",
+        "options": [
+          "Nil",
+          "Can",
+          "Babası"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Kutu yıpranınca ne yaptılar?",
+        "options": [
+          "Çöpe attılar",
+          "Geri dönüşüme götürdüler",
+          "Yeniden boyadılar"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "slug": "kayip",
+    "version": 1,
+    "level": 1,
+    "region": null,
+    "title": "Kayıp Kitap",
+    "text": "Defne kütüphaneden bir kitap almıştı. Kitabı yarın geri verecekti. Ama kitap ortada yoktu. Defne yatağının altına baktı. Dolabı da aradı. Kitabı bulamadı.\n\nAblası, \"En son nerede okudun?\" diye sordu. Defne gözlerini kapatıp düşündü. Dün önce mutfakta süt içmişti. Sonra balkona çıkmış ve orada okumuştu. Ardından telefon çalmış, içeri koşmuştu.\n\nDefne hemen balkona gitti. Kitap orada da yoktu! Tam o sırada kedileri Boncuk'u gördü. Boncuk sepetinde uyuyordu. Başının altında mavi bir şey vardı.\n\nDefne güldü. Kitabı Boncuk yastık yapmıştı! Kitabı yavaşça aldı ve yerine yumuşak bir bez koydu. Sonra kitabı hemen çantasına yerleştirdi.",
+    "wordCount": 92,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Ablası Defne'ye nasıl yardım etti?",
+        "options": [
+          "En son okuduğu yeri sordu",
+          "Yeni bir kitap aldı",
+          "Kütüphaneye gitti"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Defne kitabı en son nerede okumuştu?",
+        "options": [
+          "Mutfakta",
+          "Yatağında",
+          "Balkonda"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Defne sonunda kitabı neden çantasına koydu?",
+        "options": [
+          "Ablasının kitabı görmemesi için",
+          "Geri vermeyi unutmamak için",
+          "Boncuk okusun diye"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "slug": "ari",
+    "version": 1,
+    "level": 2,
+    "region": null,
+    "title": "Arıların Dansı",
+    "text": "Bir bal arısı zengin bir çiçek tarlası bulduğunda bu haberi kendine saklamaz. Kovana döner ve diğer arılara tarlanın yerini anlatır. Üstelik bunu konuşarak değil, dans ederek yapar.\n\nArı, peteğin üstünde düz bir çizgi boyunca ilerlerken karnını hızla iki yana sallar. Sonra bir yana dönüp başladığı yere gelir ve aynı çizgiyi yeniden yürür. Bu kez öbür yana döner. Yukarıdan bakılsa arının sekiz rakamına benzeyen bir yol çizdiği görülürdü.\n\nBu dansta iki önemli bilgi gizlidir. Düz çizginin yönü, tarlanın güneşe göre hangi tarafta olduğunu gösterir. Karın sallamanın süresi ise uzaklığı anlatır. Arı ne kadar uzun süre sallanırsa çiçekler o kadar uzaktadır.\n\nKovanın içi karanlıktır. Bu yüzden diğer arılar dansı gözleriyle izleyemez. Dansçıya iyice yaklaşır, antenleriyle ona dokunur ve titreşimlerini hissederler. Dansçının üzerindeki çiçek kokusu da onlara ne arayacaklarını söyler.\n\nBu davranışın anlamını Karl von Frisch adlı bilim insanı çözdü. Uzun yıllar arıları gözlemledi, bazılarını renkli noktalarla işaretledi ve yaptıkları dansları karşılaştırdı. Çalışmaları ona 1973 yılında Nobel Ödülü kazandırdı. Küçücük bir böceğin dansı, hayvanların birbirine ne kadar ayrıntılı bilgi verebildiğini göstermişti.",
+    "wordCount": 168,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Arı karnını uzun süre sallarsa bu ne anlama gelir?",
+        "options": [
+          "Çiçekler uzaktadır",
+          "Tehlike vardır",
+          "Tarla çok küçüktür",
+          "Kovan doludur"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Diğer arılar dansı neden dokunarak izler?",
+        "options": [
+          "Dansçı çok hızlı olduğu için",
+          "Kokudan rahatsız oldukları için",
+          "Arıların gözleri hiç görmediği için",
+          "Kovanın içi karanlık olduğu için"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Dansın düz çizgisi neyi gösterir?",
+        "options": [
+          "Çiçeklerin rengini",
+          "Arıların sayısını",
+          "Tarlanın yönünü",
+          "Havanın durumunu"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Von Frisch bazı arıları neden işaretlemiş olabilir?",
+        "options": [
+          "Onları öbür kovanların arılarından korumak için",
+          "Hangi arının ne yaptığını izlemek için",
+          "Daha hızlı uçmaları için",
+          "Çiçeklerden korumak için"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "slug": "magara",
+    "version": 1,
+    "level": 2,
+    "region": null,
+    "title": "Mağaradaki Ses",
+    "text": "Okul gezisinin son durağı eski bir mağaraydı. Rehber, öğrencilere kask dağıttı ve gruptan ayrılmamalarını söyledi. İçerisi serin ve nemliydi. Tavandan sarkan taşların ucunda su damlaları parlıyordu.\n\nSelin en arkada yürüyordu. Geniş bir salona girdiklerinde durup çantasını düzeltti. Başını kaldırdığında grubun ışıkları görünmüyordu. \"Neredesiniz?\" diye bağırdı. Karanlığın içinden bir ses aynı soruyu sordu: \"Neredesiniz?\"\n\nSelin'in kalbi hızla çarpmaya başladı. Bir kez daha seslendi. Ses yine onun sözlerini tekrar etti. O anda fen dersini hatırladı. Ses, sert duvarlara çarpınca geri dönüyordu. Duyduğu şey bir yabancı değil, kendi sesinin yankısıydı.\n\nRahatlayınca daha iyi düşünebildi. Rehber gezinin başında, \"Kaybolursanız olduğunuz yerde kalın,\" demişti. Selin yürümek yerine bir kayanın yanında durdu. Kaskındaki feneri geldiği yöne çevirdi ve ışığı düzenli aralıklarla açıp kapattı.\n\nBirkaç dakika sonra uzaktan bir ışık ona aynı şekilde karşılık verdi. Rehber ve arkadaşı Arda geliyordu. Arda, Selin'in yokluğunu sayım sırasında fark etmişti. Rehber, \"Yerinde kalman işimizi çok kolaylaştırdı,\" dedi.\n\nDönüş yolunda Arda, \"Korktun mu?\" diye sordu. Selin gülümsedi. \"Evet,\" dedi. \"Ama korktuğum şeyin kendi sesim olduğunu anlayınca geçti.\"",
+    "wordCount": 166,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Selin gruptan nasıl ayrı kaldı?",
+        "options": [
+          "Başka bir yola saptı",
+          "Çantasını düzeltmek için durdu",
+          "Şaka yapmak için bir kayanın arkasına saklandı",
+          "Arda'yı aramaya gitti"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Selin'in duyduğu ses neydi?",
+        "options": [
+          "Rehberin sesi",
+          "Su damlalarının sesi",
+          "Kendi sesinin yankısı",
+          "Başka bir grubun sesi"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Selin yerinde kalmaya neden karar verdi?",
+        "options": [
+          "Rehberin sözünü hatırladığı için",
+          "Feneri bozulduğu için",
+          "Çok yorulduğu için",
+          "Yolu kapalı gördüğü için"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Hikâyeden hangi sonuç çıkarılabilir?",
+        "options": [
+          "Mağaralar gezilmemelidir",
+          "Yankı tehlikeli bir olaydır",
+          "Yalnız yürüyen kişi gruptan daha hızlı ilerler",
+          "Sakin düşünmek zor anda yardımcı olur"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "slug": "tuz",
+    "version": 1,
+    "level": 2,
+    "region": null,
+    "title": "Sofradaki Tuzun Yolculuğu",
+    "text": "Yemeğe serptiğimiz bir tutam tuz, sofraya gelene kadar uzun bir yol izler. Bu yol çoğu zaman denizde, bir gölde ya da yerin altında başlar.\n\nDeniz suyu tuzludur. Çünkü yağmur ve akarsular, kayalardan çözdükleri mineralleri çok uzun zamandan beri denizlere taşır. Deniz suyu buharlaştığında mineraller geride kalır ve birikir.\n\nİnsanlar bu olaydan yararlanır. Kıyılarda geniş ve sığ havuzlar yapılır, içlerine deniz suyu doldurulur. Güneş ve rüzgâr suyu yavaş yavaş buharlaştırır. Havuzun dibinde beyaz tuz kristalleri kalır. İşçiler ya da makineler bu tuzu toplar, yıkar ve kurutur.\n\nYerin altındaki tuz ise çok eski denizlerin izidir. Milyonlarca yıl önce kuruyan denizlerin tuzu, zamanla toprak ve kaya katmanlarının altında kalmıştır. Madenciler bu kaya tuzunu tüneller açarak çıkarır.\n\nBuzdolabı yokken tuz bugünkünden çok daha değerliydi. İnsanlar eti, balığı ve peyniri tuzlayarak saklardı. Tuz, yiyeceğin içindeki suyu çektiği için onu bozan küçük canlıların çoğalması zorlaşırdı. Bu nedenle tuz uzak yerlere taşınır, ticareti yapılırdı.\n\nBugün tuz kolayca bulunuyor. Artık asıl sorun onu bulmak değil, fazla tüketmemek. Uzmanlar, çok tuzlu beslenmenin sağlığa zarar verebileceğini söylüyor.",
+    "wordCount": 167,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Deniz suyu buharlaşınca tuza ne olur?",
+        "options": [
+          "Havaya karışır",
+          "Geride kalır",
+          "Tatlı suya dönüşür",
+          "Yok olur"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Yerin altındaki tuz nereden gelir?",
+        "options": [
+          "Yağmur bulutlarından",
+          "Yanardağlardan",
+          "Madencilerin depolarından",
+          "Kurumuş eski denizlerden"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Tuz eskiden neden çok değerliydi?",
+        "options": [
+          "Yiyecekleri saklamaya yaradığı için",
+          "Yalnızca sarayların süslenmesinde kullanıldığı için",
+          "Denizlerde bulunmadığı için",
+          "Rengi beyaz olduğu için"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Son paragrafta asıl vurgulanan nedir?",
+        "options": [
+          "Tuzun bulunmasının zorlaştığı",
+          "Tuz ticaretinin bittiği",
+          "Tuzu ölçülü kullanmak gerektiği",
+          "Tuzun artık hiçbir yemeğe konmaması gerektiği"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "slug": "fosil",
+    "version": 1,
+    "level": 2,
+    "region": null,
+    "title": "Taşlaşan İzler",
+    "text": "Milyonlarca yıl önce yaşamış bir hayvanı bugün kimse göremez. Yine de onun ne kadar büyük olduğunu, nasıl yürüdüğünü, hatta ne yediğini tahmin edebiliriz. Bunu fosillere borçluyuz.\n\nFosil, çok eski canlılardan günümüze kalan izlere denir. Bir kemik, bir kabuk, bir yaprak izi ya da çamurda kalmış bir ayak izi fosil olabilir.\n\nFosil oluşması için birkaç koşulun bir araya gelmesi gerekir. Örneğin ölen bir hayvanın kısa sürede çamur ya da kumla örtülmesi gerekir. Yoksa bedeni başka canlılar tarafından parçalanır veya çürür. Örtülen kemiklerin içine zamanla mineral taşıyan sular sızar. Mineraller kemiğin boşluklarını doldurur ve kemik taş gibi sertleşir. Üstteki katmanlar ise giderek kayaya dönüşür.\n\nFosiller, yağmur ve rüzgâr kayaları aşındırdığında yüzeye çıkabilir. Bilim insanları bir fosil bulduklarında hemen çekip almazlar. Önce yerini ölçer, fotoğrafını çekerler. Sonra çevresindeki toprağı küçük fırçalarla temizlerler. Çünkü fosilin hangi katmanda ve nasıl durduğu da önemli bir bilgidir.\n\nCanlıların çok azı fosilleşir. Bu yüzden geçmişin resmi, parçalarının çoğu kayıp bir yapboza benzer. Her yeni fosil bu yapboza bir parça ekler ve bazen eski bir tahmini değiştirir.",
+    "wordCount": 168,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Aşağıdakilerden hangisi fosil olabilir?",
+        "options": [
+          "Yeni kesilmiş bir dal",
+          "Dün atılmış bir kabuk",
+          "Çok eski bir ayak izi",
+          "Deniz kıyısındaki kum"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Ölen hayvanın hızla örtülmesi neden önemlidir?",
+        "options": [
+          "Bedeni çürümeden korunur",
+          "Rengi değişmez",
+          "Yüzeye çabuk çıkar",
+          "Daha hafif olur"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Bilim insanları fosili neden hemen almaz?",
+        "options": [
+          "Fosiller çok sıcak olduğu için",
+          "Yağmuru bekledikleri için",
+          "Kemiklerin kuruması gerektiği için",
+          "Bulunduğu yer de bilgi verdiği için"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Yazar geçmişi neden eksik bir yapboza benzetiyor?",
+        "options": [
+          "Fosiller oyuncak yapıldığı için",
+          "Canlıların çok azı fosilleştiği için",
+          "Fosillerin renkleri birbirinden farklı olduğu için",
+          "Bilim insanları boş zamanlarında oyun oynadığı için"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "slug": "nobet",
+    "version": 1,
+    "level": 2,
+    "region": null,
+    "title": "Fenerdeki Gece",
+    "text": "Nehir yaz tatilinde halasının yanına, küçük bir adaya gitmişti. Halası Sevgi, adadaki deniz fenerinin bakımından sorumluydu. Fenerin ışığı her akşam kendiliğinden yanar, sabah kendiliğinden sönerdi.\n\nBir gece şimşekler çakmaya başladı. Büyük bir gürültünün ardından evin ışıkları gitti. Nehir pencereye koştu. Fener de karanlıktı. Halası hemen yağmurluğunu giydi. \"Yedek akü devreye girmemiş,\" dedi. \"Balıkçılar henüz dönmedi. Işığı görmezlerse kayalıkları fark edemeyebilirler.\"\n\nBirlikte yüz yirmi basamağı tırmandılar. Yukarıda halası bir dolap açtı ve kabloları incelemeye başladı. Nehir'e de el fenerini tutma görevini verdi. \"Işığı elimden ayırma,\" dedi. Nehir'in kolu kısa sürede yoruldu. Yine de feneri kıpırdatmadı.\n\nHalası gevşemiş bir kabloyu buldu ve yerine sıkıştırdı. Önce bir tık sesi duyuldu. Sonra büyük lamba yavaşça aydınlandı ve dönmeye başladı. Işık, karanlık denizin üstünden uzun bir kol gibi geçti.\n\nYarım saat sonra iki tekne limana girdi. Ertesi sabah balıkçılardan biri kapıyı çaldı ve bir kasa balık bıraktı. \"Dün gece ışığı yakan ustaya,\" dedi. Sevgi Hala gülerek Nehir'i gösterdi. \"Ustalar,\" diye düzeltti. \"Dün gece iki kişiydik.\"",
+    "wordCount": 160,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Fener neden sönmüştü?",
+        "options": [
+          "Elektrik kesilmiş, yedek akü çalışmamıştı",
+          "Sabah olmuştu",
+          "Balıkçılar limana dönünce onu elleriyle kapatmıştı",
+          "Lambası kırılmıştı"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Nehir'in görevi neydi?",
+        "options": [
+          "Kabloları sıkıştırmak",
+          "Balıkçıları aramak",
+          "El fenerini tutmak",
+          "Basamakları saymak"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Işığın hemen yanması neden önemliydi?",
+        "options": [
+          "Evin ısınması için",
+          "Teknelerin kayalıkları görebilmesi için",
+          "Nehir'in karanlıktan korkmadan uyuyabilmesi için",
+          "Yağmurun dinmesi için"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Sevgi Hala \"Ustalar\" diyerek ne anlatmak istedi?",
+        "options": [
+          "Balıkçıların da usta olduğunu",
+          "Fenerin bozulmadığını",
+          "Balıkların az olduğunu",
+          "Nehir'in de katkısı olduğunu"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "slug": "damla",
+    "version": 1,
+    "level": 2,
+    "region": null,
+    "title": "Bir Damlanın Yolculuğu",
+    "text": "Bardağındaki su sana yeni görünebilir. Oysa Dünya'daki su çok eskidir ve sürekli yer değiştirir. Bugün içtiğin suyun bir bölümü, bir zamanlar bir buluttan düşmüş ya da bir buzulun içinde beklemiş olabilir.\n\nBu yolculuğu başlatan güç Güneş'tir. Güneş; denizleri, gölleri ve ıslak toprağı ısıtır. Isınan suyun bir bölümü buharlaşır ve havaya karışır. Su buharı gözle görülmez. Bitkiler de yapraklarından havaya su buharı verir.\n\nBuhar yükseldikçe soğur. Yeterince soğuduğunda havadaki minik tozların çevresinde çok küçük su damlacıklarına dönüşür. Milyarlarca damlacık bir araya gelince bulut oluşur. Damlacıklar birleşip ağırlaştığında yağmur olarak düşer. Hava çok soğuksa kar da yağabilir.\n\nYere inen suyun hepsi aynı yolu izlemez. Bir bölümü derelere ve nehirlere akarak denize ulaşır. Bir bölümü toprağa sızar, kayaların arasında birikir ve yer altı suyunu oluşturur. Kuyulardan ve pınarlardan çıkan su buradan gelir. Bir bölümünü de bitkiler kökleriyle emer.\n\nBu dönüş hiç durmaz. Ancak kullanabileceğimiz tatlı su azdır. Dünya'daki suyun çok büyük bölümü tuzludur, tatlı suyun çoğu da buzullarda donmuştur. Bu nedenle suyu kirletmemek, onu az kullanmak kadar önemlidir.",
+    "wordCount": 165,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Su döngüsünü başlatan güç nedir?",
+        "options": [
+          "Rüzgâr",
+          "Nehirler",
+          "Bitkiler",
+          "Güneş'in ısısı"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Bulutlar nasıl oluşur?",
+        "options": [
+          "Dumanın yükselmesiyle",
+          "Buharın soğuyup damlacıklara dönüşmesiyle",
+          "Deniz yüzeyinin donup havaya yükselmesiyle",
+          "Yağmurun yere çarpmasıyla"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Kuyulardan çıkan su nereden gelir?",
+        "options": [
+          "Toprağa sızan sudan",
+          "Doğrudan denizden",
+          "Bulutların içinden",
+          "Yapraklardan"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Yazar neden suyu korumamızı istiyor?",
+        "options": [
+          "Yağmurlar tamamen duracağı için",
+          "Denizler kuruduğu için",
+          "Kullanılabilir tatlı su az olduğu için",
+          "Suyun tadı değiştiği için"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "slug": "bisiklet",
+    "version": 1,
+    "level": 2,
+    "region": null,
+    "title": "Paslı Bisiklet",
+    "text": "Emre her gün okuldan dönerken Hasan Usta'nın dükkânının önünden geçerdi. Dükkânın duvarına paslı, mavi bir bisiklet dayalıydı. Bir gün cesaretini toplayıp içeri girdi ve bisikletin fiyatını sordu.\n\nHasan Usta gözlüğünün üstünden baktı. \"O satılık değil,\" dedi. \"Zinciri kopuk, lastikleri patlak. Ama onarmak istersen senin olabilir. Aletler benden, emek senden.\"\n\nEmre, hafta sonları dükkâna gelmeye başladı. İlk gün yalnızca pas temizledi. Elleri kapkara oldu ama bisiklet pek değişmedi. İkinci hafta lastiği yamamaya çalıştı. Yamayı aceleyle yapıştırdığı için lastik yine hava kaçırdı. Emre sinirlenip aleti yere bıraktı.\n\nHasan Usta kızmadı. Lastiği bir kova suya batırdı. Küçük hava kabarcıkları deliğin yerini gösteriyordu. \"Önce dinle, sonra onar,\" dedi. \"Her arıza sana bir şey söyler.\" Emre bu kez yüzeyi iyice kuruladı, yamayı bastırdı ve bekledi. Lastik sağlam kaldı.\n\nAltı hafta sonra bisiklet hazırdı. Boyası hâlâ yer yer çizikti. Usta, \"İstersen yeniden boyayabiliriz,\" dedi. Emre parmağını bir çiziğin üstünde gezdirdi ve başını salladı. \"Böyle kalsın,\" dedi. \"Her çiziğin hikâyesini biliyorum.\"\n\nErtesi cumartesi Emre yine dükkâna geldi. Yanında, zinciri kopmuş bir bisikletle sınıf arkadaşı vardı.",
+    "wordCount": 168,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Hasan Usta bisikleti hangi koşulla verdi?",
+        "options": [
+          "Emre parasını ödeyince",
+          "Emre onu onarınca",
+          "Emre okulu bitirince",
+          "Emre dükkânı temizleyince"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "İlk yama neden tutmadı?",
+        "options": [
+          "Yama küçüktü",
+          "Lastik yeniydi",
+          "Usta yardım etmedi",
+          "Emre acele etmişti"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Usta deliğin yerini nasıl buldu?",
+        "options": [
+          "Lastiği suya batırarak",
+          "Büyüteçle bakarak",
+          "Lastiği keserek",
+          "Emre'ye sorarak"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Son paragraf bize ne düşündürüyor?",
+        "options": [
+          "Emre bisikletten sıkıldı",
+          "Dükkân kapanacak",
+          "Emre öğrendiğini paylaşacak",
+          "Arkadaşı bisikletini satacak"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "slug": "ahtapot",
+    "version": 1,
+    "level": 2,
+    "region": null,
+    "title": "Sekiz Kollu Bilmece",
+    "text": "Denizlerin en ilginç canlılarından biri ahtapottur. Üç kalbi vardır, kanı mavidir ve bedeninde tek bir kemik bile bulunmaz. Bu özelliklerin her biri onun yaşamını kolaylaştırır.\n\nKemiksiz olması, ahtapota şaşırtıcı bir esneklik verir. Bedenindeki en sert bölüm, papağan gagasına benzeyen ağzıdır. Gagasının geçebildiği hemen her delikten bütün bedenini geçirebilir. Böylece kaya aralıklarına saklanır ve kendisinden büyük avcılardan kurtulur.\n\nAhtapot görünüşünü de değiştirebilir. Derisinde renk taşıyan çok sayıda küçük kesecik vardır. Bunları açıp kapatarak saniyeler içinde kumun ya da kayanın rengini alabilir. Derisini pürüzlü hâle getirip yosuna da benzeyebilir. Saklanmak yetmezse suya koyu bir mürekkep bırakır ve bulanıklığın içinden hızla uzaklaşır.\n\nKolları da çok özeldir. Sinir hücrelerinin büyük bölümü beyninde değil, kollarındadır. Kollarındaki vantuzlar yalnızca tutmaya yaramaz, dokunduğu şeyin tadını da algılar. Yani ahtapot, bir taşın altını yoklarken aynı zamanda orada yenebilecek bir şey olup olmadığını anlar.\n\nAraştırmalarda ahtapotların kavanoz kapağı açabildiği ve basit sorunları çözebildiği görülmüştür. Buna karşın çoğu türün ömrü kısadır, birkaç yılı geçmez. Bilim insanları, bu kadar kısa yaşayan bir canlının nasıl bu kadar becerikli olabildiğini hâlâ araştırıyor.",
+    "wordCount": 169,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Ahtapot dar deliklerden nasıl geçebilir?",
+        "options": [
+          "Kollarını bırakarak",
+          "Suyu iterek",
+          "Kemiği olmadığı için",
+          "Rengini değiştirerek"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Ahtapot mürekkebi ne zaman kullanır?",
+        "options": [
+          "Kaçmak istediğinde",
+          "Yemek yerken",
+          "Uyurken",
+          "Yuva yaparken"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Vantuzların tutmak dışında ne işi vardır?",
+        "options": [
+          "Ses çıkarmak",
+          "Suyu temizlemek",
+          "Işık vermek",
+          "Tat almak"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Bilim insanlarını şaşırtan nedir?",
+        "options": [
+          "Üç kalbinin olması",
+          "Kısa ömrüne karşın becerikli olması",
+          "Denizde yaşaması",
+          "Kendisinden büyük avcılardan saklanabilmesi"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "slug": "gorev",
+    "version": 1,
+    "level": 3,
+    "region": null,
+    "title": "Aynı Anda İki İş",
+    "text": "Ders çalışırken mesajlara bakmak, toplantıda e-posta yanıtlamak ya da yemek yerken haberleri taramak... Birçok kişi bu alışkanlığı bir beceri sayar ve \"çoklu görev\" diye adlandırır. Oysa dikkat gerektiren iki işte beynimiz çoğu zaman ikisini birden yürütmez. Aralarında hızla gidip gelir.\n\nHer geçişin küçük bir bedeli vardır. Zihin, bıraktığı işin kurallarını bir kenara koymak ve yeni işin kurallarını öne çağırmak zorundadır. Bu süre tek başına çok kısadır. Ancak gün içinde yüzlerce kez tekrarlandığında hem zaman kaybettirir hem de hata olasılığını artırır. Üstelik bir önceki iş zihinden hemen silinmez. Yarım kalan bir konuşma, yeni açılan sayfayı okurken de dikkatimizin bir köşesini meşgul eder.\n\nElbette her ikili uğraş sorun yaratmaz. Yürürken sohbet edebiliriz, çünkü yürümek çoğumuz için otomatikleşmiştir. Sorun, iki işin de aynı zihinsel kaynağa ihtiyaç duymasıyla başlar. Bir metni okurken başka bir konuşmayı izlemek bu yüzden zordur: İkisi de dili işlememizi gerektirir.\n\nİlginç olan, kendimizi bu konuda iyi değerlendiremememizdir. Bazı araştırmalarda, çoklu görevde kendine en çok güvenen kişilerin testlerde özellikle başarılı olmadığı görülmüştür. Hızlı geçişler insana üretken olduğu duygusunu verir, ama bu duygu yapılan işin niteliğini göstermez.\n\nÇözüm, dikkati demir bir iradeyle zorlamak değildir. Çevreyi düzenlemek çoğu zaman daha etkilidir. Telefonu başka bir odaya bırakmak, bildirimleri belirli saatlerde toplu okumak ve bir işi bitirmeden ötekini açmamak geçiş sayısını azaltır. Çalışma süresini kısa tutup ardından gerçek bir mola vermek de işe yarayabilir.\n\nTek işe odaklanmak ilk başta yavaş görünür. Fakat gün sonunda ölçüt, kaç işe dokunduğumuz değil, kaçını gerçekten tamamladığımızdır.",
+    "wordCount": 237,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Yazara göre dikkat gerektiren iki işte beyin genellikle ne yapar?",
+        "options": [
+          "İkisini eşit dikkatle birlikte yürütür",
+          "İşler arasında hızla geçiş yapar",
+          "Zor olanı tamamen bırakır",
+          "İki katı hızlı çalışır"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Yürürken sohbet edebilmemiz neyle açıklanıyor?",
+        "options": [
+          "Sohbet etmenin hiçbir dikkat gerektirmemesiyle",
+          "Yürümenin dili kullanmasıyla",
+          "Açık havanın etkisiyle",
+          "Yürümenin otomatikleşmiş olmasıyla"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Yazar dikkat için öncelikle neyi öneriyor?",
+        "options": [
+          "Çevreyi düzenlemeyi",
+          "İradeyi zorlamayı",
+          "Molaları kaldırmayı",
+          "Daha çok iş seçmeyi"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Üretken hissetmekle ilgili hangi sonuca varılabilir?",
+        "options": [
+          "Her zaman doğru bir ölçüdür",
+          "Yalnızca işinde uzman olan kişilerde görülür",
+          "Gerçek verimi göstermeyebilir",
+          "Hata yapılmasını önler"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "slug": "kahve",
+    "version": 1,
+    "level": 3,
+    "region": null,
+    "title": "Bir Fincanın Haritası",
+    "text": "Kahvenin başlangıcı, gerçekle masalın iç içe geçtiği bir hikâyedir. En bilinen anlatıya göre Etiyopyalı bir çoban, keçilerinin kırmızı meyveler yedikten sonra canlandığını fark eder. Bu öykü olaylardan yüzyıllar sonra yazıya geçtiği için tarihçiler ona temkinli yaklaşır. Daha güvenilir izler bizi 15. yüzyılda Yemen'e götürür. Burada kahvenin, gece ibadetlerinde uyanık kalmak isteyen dervişler arasında içildiği biliniyor.\n\nİçecek, ticaret ve hac yollarını izleyerek Mekke'ye, Kahire'ye ve 16. yüzyılda İstanbul'a ulaştı. Şehirde açılan kahvehaneler kısa sürede yalnızca bir şey içilen yerler olmaktan çıktı. İnsanlar buralarda satranç oynuyor, şiir dinliyor, haberleri konuşuyordu. Farklı mesleklerden kişilerin aynı odada oturup sohbet etmesi yeni bir toplumsal alan yaratmıştı.\n\nBu durum herkesi memnun etmedi. Yöneticiler, denetleyemedikleri konuşmalardan kaygı duydu ve kahvehaneler zaman zaman yasaklandı. Yasakların sık sık yinelenmesi, aslında pek de başarılı olmadıklarını düşündürür.\n\nKahve 17. yüzyılda Avrupa'ya yayıldığında benzer bir süreç yaşandı. Londra'daki bazı kahvehanelerde bir fincan parasına gazete okunabiliyor, saatlerce tartışma dinlenebiliyordu. Denizcilerin ve tüccarların buluştuğu bir kahvehane, zamanla dünyanın tanınmış sigorta piyasalarından birinin doğduğu yer oldu.\n\nHikâyenin karanlık bir yüzü de var. Talep arttıkça Avrupalı devletler, sömürgelerinde geniş kahve tarlaları kurdu. Bu tarlalarda çoğu zaman köleleştirilmiş ya da zorla çalıştırılan insanların emeği kullanıldı. Fincandaki keyif, uzaktaki ağır bir bedelin üstünde yükseliyordu.\n\nBugün kahve milyonlarca çiftçinin geçim kaynağıdır. Ancak fiyatlar hızla değişebildiği için küçük üreticiler kazançlarını önceden kestiremez. İklimin ısınması da uygun tarım alanlarını tehdit ediyor. Bir fincan kahve bu yüzden yalnızca bir içecek değil; ticaretin, sohbetin ve eşitsizliğin birlikte çizdiği bir haritadır.",
+    "wordCount": 237,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Tarihçiler çoban öyküsüne neden temkinli yaklaşıyor?",
+        "options": [
+          "Keçilerin kırmızı meyve yemediği kanıtlandığı için",
+          "Öykü çok sonra yazıya geçtiği için",
+          "Öykü İstanbul'da geçtiği için",
+          "Kahve Avrupa'da bulunduğu için"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Yöneticileri kahvehanelerde asıl ne kaygılandırdı?",
+        "options": [
+          "Denetleyemedikleri konuşmalar",
+          "Kahvenin halk için fazla pahalı olması",
+          "Satranç oynanması",
+          "Dükkânların küçüklüğü"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Yasakların sık yinelenmesinden ne çıkarılıyor?",
+        "options": [
+          "Halkın kahveyi sevmediği",
+          "Kahvenin tükendiği",
+          "Yasakların pek işe yaramadığı",
+          "Kahvehanelerin yalnızca Yemen'de açıldığı"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Yazar kahveyi neden bir haritaya benzetiyor?",
+        "options": [
+          "Fincanlarda harita olduğu için",
+          "Kahve yalnızca denizciler tarafından içildiği için",
+          "Çekirdeklerinin biçimi bazı ülkelerin sınırlarına benzediği için",
+          "Ticareti, sohbeti ve eşitsizliği birlikte gösterdiği için"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "slug": "unutma",
+    "version": 1,
+    "level": 3,
+    "region": null,
+    "title": "Unutmanın Eğrisi",
+    "text": "Alman psikolog Hermann Ebbinghaus, 1880'lerde belleği ölçmek için alışılmadık bir yol seçti: Kendi üzerinde deney yaptı. Önceden bildiği sözcüklerin sonucu etkilemesini istemediği için anlamsız heceler uydurdu. Bu hecelerden oluşan listeleri ezberledi, ardından belirli aralıklarla ne kadarını hatırladığını sınadı.\n\nElde ettiği sonuç bugün \"unutma eğrisi\" adıyla anılıyor. Öğrendiklerimizin önemli bir bölümünü ilk saatlerde ve günlerde yitiriyoruz. Sonra kayıp yavaşlıyor. Yani unutma düz bir yokuş değil, başta dik inen ve giderek yataylaşan bir eğridir. Eğrinin ne kadar dik olacağı malzemeye göre değişir. Anlamlı bir metin, rastgele hecelerden genellikle çok daha iyi hatırlanır.\n\nBu bulgunun umut verici bir yanı da var. Bir bilgiyi unutmaya başladığımız sırada tekrar edersek bellek güçlenir ve sonraki unutma yavaşlar. Araştırmacılar buna aralıklı tekrar diyor. Aynı konuyu bir gecede dört saat çalışmak yerine dört ayrı güne bölmek, toplam süre değişmese bile çoğu zaman daha kalıcı sonuç verir.\n\nTekrarın biçimi de önemlidir. Notları yeniden okumak insana konuyu biliyormuş duygusu verir. Çünkü satırlar tanıdık gelir. Ancak tanımak ile hatırlamak aynı şey değildir. Defteri kapatıp bilgiyi kendi sözlerimizle anlatmaya çalışmak daha zordur, fakat öğrenmeyi daha çok destekler. Hatırlarken yaşanan o küçük zorlanma, çalışmanın boşa gittiğini değil, işe yaradığını gösterebilir.\n\nUnutmayı bütünüyle bir kusur saymak da doğru olmaz. Dün sabah gördüğümüz her yüzü, her tabelayı saklasaydık gerekli olanı bulmak zorlaşırdı. Bellek bir depo gibi her şeyi yığmaz; kullanılanı öne çıkarır, kullanılmayanı geri çeker.\n\nO hâlde asıl soru \"Nasıl hiç unutmam?\" değil, \"Neyi, ne zaman yeniden hatırlamalıyım?\" olmalıdır. Ebbinghaus'un uydurma heceleri, öğrenmenin tek seferlik bir olay değil, aralıklarla sürdürülen bir alışkanlık olduğunu göstermeye devam ediyor.",
+    "wordCount": 251,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Ebbinghaus neden anlamsız heceler kullandı?",
+        "options": [
+          "Ezberlemesi kolay olduğu için",
+          "Başka sözcük bulamadığı için",
+          "Önceki bilgilerin sonucu etkilememesi için",
+          "Öğrencilerine yeni bir dil öğretmek istediği için"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Unutma eğrisi nasıl bir değişim gösterir?",
+        "options": [
+          "Başta hızlı, sonra yavaş",
+          "Başta yavaş, sonra hızlı",
+          "Her gün aynı miktarda",
+          "Yalnızca yaşlılıkta belirgin"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Notları yeniden okumak neden yanıltıcı olabilir?",
+        "options": [
+          "Ders notları çoğunlukla yanlış bilgi içerdiği için",
+          "Çok uzun sürdüğü için",
+          "Gözleri yorduğu için",
+          "Tanıdık gelmek hatırlamak sanıldığı için"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Yazarın unutmaya bakışı nedir?",
+        "options": [
+          "Tedavi edilmesi gereken ciddi bir hastalıktır",
+          "Gereksizi geri çekerek yarar da sağlar",
+          "Öğrenmeyi olanaksız kılar",
+          "Yalnızca tembellikten kaynaklanır"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "slug": "projeksiyon",
+    "version": 1,
+    "level": 3,
+    "region": null,
+    "title": "Haritalar Neden Yanıltır?",
+    "text": "Bir portakalın kabuğunu tek parça soyup masaya düzgünce yaymayı deneyin. Kabuk ya yırtılır ya da buruşur. Harita yapanlar da aynı sorunla karşı karşıyadır: Küreye benzeyen bir yüzeyi, bozmadan düz bir kâğıda aktarmak olanaksızdır. Bu yüzden her dünya haritası bir şeyden vazgeçer. Kimi alanları, kimi biçimleri, kimi de uzaklıkları bozar.\n\nEn tanınmış örnek, Gerardus Mercator'un 1569'da yayımladığı haritadır. Mercator, denizcilere yardım etmek istiyordu. Haritasında yönler öyle korunuyordu ki pusulayla sabit bir yönde ilerleyen geminin yolu düz bir çizgi olarak çizilebiliyordu. Bu, açık denizde büyük kolaylıktı.\n\nAncak bu kolaylığın bir bedeli vardı. Ekvator'dan uzaklaştıkça kara parçaları olduğundan büyük görünür. Haritada Grönland ile Afrika birbirine yakın büyüklükte durur. Gerçekte Afrika, Grönland'ın yaklaşık on dört katıdır. Harita hatalı çizilmiş değildir; yalnızca alanları karşılaştırmak için tasarlanmamıştır.\n\nSorun, aracın amacı dışında kullanılmasıyla başladı. Denizciler için yapılan harita uzun yıllar okul duvarlarını süsledi. Nesiller boyunca öğrenciler, kutuplara yakın ülkeleri gerçekte olduğundan çok daha büyük sandı. Bazı araştırmacılar, bu görüntünün ülkelerin önemine ilişkin düşüncelerimizi de etkileyebileceğini savundu.\n\nAlanları doğru oranda gösteren haritalar da vardır. Fakat onlarda kıtaların biçimi gerilmiş ya da basılmış görünür. Günümüzde birçok atlas, hiçbir özelliği tam korumayan ama bütün bozulmaları makul düzeyde tutan haritalar kullanır.\n\nKusursuz harita yoksa yapılacak şey haritalara güvenmemek değildir. Önce ne için yapıldıklarını sormaktır. Aynı soru grafikler, sıralamalar ve istatistikler için de geçerlidir. Her biri dünyayı sadeleştirir. Sadeleştirirken neyi koruduğunu ve neyi gözden çıkardığını bilmek, gördüğümüzü doğru okumanın ilk koşuludur.",
+    "wordCount": 229,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Portakal kabuğu örneği neyi açıklıyor?",
+        "options": [
+          "Haritaların basımında neden özel kâğıt kullanıldığını",
+          "Dünyanın rengini",
+          "Küresel yüzeyin bozulmadan düzleştirilemeyeceğini",
+          "Denizcilerin ne yediğini"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Mercator haritası denizcilere neden yararlıydı?",
+        "options": [
+          "Sabit yönlü rotalar düz çizgi olduğu için",
+          "Alanları doğru gösterdiği için",
+          "Küçük ve hafif olduğu için",
+          "Bütün limanların adlarını ve derinliklerini içerdiği için"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Yazara göre sorun nereden doğdu?",
+        "options": [
+          "Mercator'un ölçüm hatasından",
+          "Haritanın amacı dışında kullanılmasından",
+          "Afrika'nın haritada hiç gösterilmemesinden",
+          "Atlasların yasaklanmasından"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Metnin ana düşüncesi nedir?",
+        "options": [
+          "Haritalara güvenilmemelidir",
+          "En iyi harita Mercator'unkidir",
+          "Okullarda düz haritalar yasaklanıp yalnızca küre kullanılmalıdır",
+          "Bir aracın neyi koruyup neyi bozduğu bilinmelidir"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "slug": "direnc",
+    "version": 1,
+    "level": 3,
+    "region": null,
+    "title": "Görünmeyen Yarış",
+    "text": "Alexander Fleming 1928'de laboratuvarına döndüğünde, bakteri yetiştirdiği kaplardan birine küf bulaştığını gördü. Küfün çevresindeki bakteriler yok olmuştu. Bu gözlem penisilinin yolunu açtı. Maddenin geniş ölçüde kullanılabilir bir ilaca dönüşmesi ise başka bilim insanlarının yıllar süren çalışmasını gerektirdi. Sonuçta bir zamanlar ölümcül olabilen pek çok enfeksiyon tedavi edilebilir hâle geldi.\n\nFleming bir tehlikeyi de erkenden dile getirdi: İlaç yanlış kullanılırsa bakteriler ona dayanıklı hâle gelebilirdi. Bugün \"antibiyotik direnci\" dediğimiz sorun tam olarak budur.\n\nDirenç, bakterilerin ilacı tanıyıp bilinçli olarak önlem almasıyla oluşmaz. Büyük bir bakteri topluluğunda rastlantısal farklılıklar bulunur. Bazıları ilaçtan daha az etkilenir. Antibiyotik duyarlı bakterileri öldürdüğünde geriye dayanıklı olanlar kalır ve çoğalır. Üstelik bakteriler direnç sağlayan genleri birbirine aktarabilir. Antibiyotiği ne kadar sık ve gereksiz kullanırsak bu seçilimi o kadar hızlandırırız.\n\nYaygın yanlışlardan biri, antibiyotiğin her hastalığa iyi geldiği inancıdır. Antibiyotikler bakterilere karşı etkilidir. Soğuk algınlığı ve grip gibi hastalıklara ise virüsler yol açar; antibiyotikler virüslere etki etmez. Bir başka yanlış, evde kalan ilacı benzer bir şikâyette kullanmaktır. Hangi ilacın ne kadar süreyle kullanılacağına hekim karar vermelidir.\n\nSorun yalnızca hastanelerle sınırlı değildir. Antibiyotikler hayvancılıkta da kullanılır ve dirençli bakteriler insanlar, hayvanlar ve çevre arasında yayılabilir. Yeni bir antibiyotik geliştirmek uzun ve pahalıdır. Bu nedenle eldeki ilaçların etkisini korumak, yenilerini bulmak kadar değerlidir.\n\nEl yıkamak, aşıları ihmal etmemek ve ilaçları yalnızca gerektiğinde kullanmak sıradan önlemler gibi görünebilir. Oysa önlenen her enfeksiyon, kullanılmayan bir antibiyotik demektir. Bu yarışta amaç bakterileri bütünüyle yenmek değil, onlara gereksiz yere avantaj vermemektir.",
+    "wordCount": 237,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Fleming hangi tehlikeye dikkat çekmişti?",
+        "options": [
+          "Küfün bütün laboratuvarlara yayılıp hastalık yapmasına",
+          "İlacın çok pahalı olmasına",
+          "Virüslerin çoğalmasına",
+          "Yanlış kullanımın dayanıklı bakteriler doğurmasına"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Metne göre direnç nasıl yaygınlaşır?",
+        "options": [
+          "Duyarlılar ölür, dayanıklılar çoğalır",
+          "Bakteriler ilacı tanıyıp bilinçli önlem alır",
+          "Virüsler bakteriye dönüşür",
+          "İlaç bakterileri besler"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Grip için antibiyotik neden uygun değildir?",
+        "options": [
+          "Grip kendiliğinden hiç geçmediği için",
+          "İlaç artık yalnızca hayvancılıkta kullanıldığı için",
+          "Gribe virüsler yol açtığı için",
+          "Grip küften bulaştığı için"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "\"Önlenen her enfeksiyon, kullanılmayan bir antibiyotik demektir\" sözü neyi anlatır?",
+        "options": [
+          "İlaçların tamamen bırakılması gerektiğini",
+          "Korunmanın direnci de yavaşlatacağını",
+          "Aşıların içinde az miktarda antibiyotik bulunduğunu",
+          "Hastanelerin gereksiz olduğunu"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "slug": "derin",
+    "version": 1,
+    "level": 3,
+    "region": null,
+    "title": "Güneşsiz Yaşam",
+    "text": "Uzun süre boyunca yaşamın temelinde her zaman Güneş olduğu düşünülürdü. Bitkiler ışıkla besin üretir, otçullar bitkileri, etçiller otçulları yer. Derin denizin dibine ise ışık ulaşmaz. Bu nedenle orada yalnızca yukarıdan düşen artıklarla beslenen, seyrek bir yaşam bekleniyordu.\n\n1977'de Galápagos Adaları yakınlarında dalan araştırmacılar bu beklentiyi değiştiren bir görüntüyle karşılaştı. Yaklaşık iki buçuk kilometre derinlikte, deniz tabanındaki çatlaklardan sıcak su fışkırıyordu. Bacaların çevresi çıplak değildi. Dev tüp solucanları, midyeler ve yengeçler kalabalık topluluklar oluşturmuştu. Ekibin asıl amacı jeolojik bir olayı incelemekti; gemide biyolog bile yoktu.\n\nPeki bu canlılar neyle besleniyordu? Yanıt bakterilerdeydi. Bacalardan çıkan su, hidrojen sülfür gibi kimyasal maddeler taşır. Bazı bakteriler bu maddelerden elde ettikleri enerjiyle besin üretir. Bu olaya kemosentez denir. Yani burada besin zincirinin ilk halkasında ışığı kullanan bitkiler değil, kimyasal enerjiyi kullanan mikroplar vardır.\n\nDev tüp solucanının ağzı ve midesi yoktur. Bedeninin içinde milyarlarca bakteri barındırır. Solucan onlara gerekli maddeleri taşır, bakteriler de ona besin sağlar. İki taraf da bu ortaklıktan kazançlı çıkar.\n\nBu topluluklar kalıcı değildir. Yer kabuğundaki hareketler bir bacayı susturabilir, birkaç kilometre ötede yenisini açabilir. Baca sönünce çevresindeki yaşam da dağılır. Canlıların yeni bacalara nasıl ulaştığı hâlâ araştırılan sorular arasındadır. Larvalarının akıntılarla taşındığı düşünülüyor.\n\nKeşfin etkisi denizle sınırlı kalmadı. Yaşam ışık olmadan da sürebiliyorsa onu ararken yalnızca güneşli yüzeylere bakmak yeterli olmayabilir. Jüpiter'in ve Satürn'ün bazı uydularında, buz kabuğunun altında okyanuslar bulunduğuna ilişkin güçlü işaretler var. Orada yaşam olduğu bilinmiyor. Fakat deniz dibindeki karanlık bacalar, bu sorunun neden ciddiye alındığını açıklıyor.",
+    "wordCount": 238,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "1977'deki dalışın asıl amacı neydi?",
+        "options": [
+          "Yeni canlı türleri bulmak",
+          "Jeolojik bir olayı incelemek",
+          "Batık bir gemiyi aramak",
+          "Balıkçılık yapmak"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Baca çevresinde besin zincirini başlatan nedir?",
+        "options": [
+          "Yüzeyden dibe kadar ulaşan güneş ışığı",
+          "Deniz yosunları",
+          "Kimyasal enerji kullanan bakteriler",
+          "Dev yengeçler"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Tüp solucanı ile bakteriler arasındaki ilişki nasıldır?",
+        "options": [
+          "İki tarafa da yarar sağlar",
+          "Solucana zarar verir",
+          "Bakterileri yok eder",
+          "Rastlantısal ve önemsizdir"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Keşif, uzayda yaşam arayışını nasıl etkiledi?",
+        "options": [
+          "Uydularda yaşamı kanıtladı",
+          "Uydulara araç gönderilmesini tamamen durdurdu",
+          "Yalnızca Mars'ı öne çıkardı",
+          "Işıksız ortamların da düşünülmesini sağladı"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "slug": "tren",
+    "version": 1,
+    "level": 3,
+    "region": null,
+    "title": "Son Tren",
+    "text": "İstasyonun saati on biri kırk geçeyi gösteriyordu. Ayla bilet gişesinin kapalı olduğunu görünce adımlarını hızlandırdı. Peronda yalnızca bir kişi vardı: Dizlerinin üstünde eski bir keman kutusu tutan yaşlı bir adam.\n\n\"Son tren geçti mi?\" diye sordu Ayla, nefes nefese.\n\n\"Daha değil,\" dedi adam. \"Ama gecikecek. Hep gecikir.\"\n\nAyla bankın öbür ucuna oturdu ve telefonunu çıkardı. Ertesi sabah başka bir şehirde iş görüşmesi vardı. Hazırladığı yanıtları dördüncü kez okumaya başladı. Dudakları kıpırdıyor, ayağı durmadan yere vuruyordu. Adam bir süre onu izledi.\n\n\"Sınav mı?\" diye sordu.\n\n\"Onun gibi bir şey. İş görüşmesi. Bir yanlış yaparsam her şey biter.\"\n\nAdam güldü ama alaycı değildi. Keman kutusunu açtı. İçindeki çalgının gövdesinde, bir uçtan öbürüne uzanan ince bir çatlak vardı. \"İlk büyük konserimden bir saat önce düşürdüm,\" dedi. \"Ben de her şey bitti sanmıştım. Yedek kemanım yoktu. Çatlağı bantladım ve sahneye çıktım.\"\n\n\"Nasıl geçti?\"\n\n\"Kötü başladı. Ses boğuktu, ellerim titriyordu. Sonra bir şey fark ettim: Kimse kusursuz bir keman dinlemeye gelmemişti. Müzik dinlemeye gelmişlerdi.\" Kutuyu yavaşça kapattı. \"O kemanı onarttım ama çatlağın izini bıraktırdım.\"\n\nUzaktan rayların uğultusu duyuldu. Trenin ışığı perona vurduğunda Ayla telefonuna baktı. Ezberlediği cümleler ekranda düzgün sıralar hâlinde duruyordu. Bir an düşündü, sonra ekranı kapatıp telefonu çantasına koydu.\n\nKapılar açıldı. Ayla içeri girdi, dönüp adama baktı. Yaşlı adam yerinden kalkmamıştı.\n\n\"Siz binmiyor musunuz?\"\n\n\"Ben kimseyi beklemiyorum, bir yere de gitmiyorum,\" dedi adam. \"Evim şu köşede. Geceleri istasyonu severim. Burada herkes bir şeyin başındadır.\"\n\nTren hareket etti. Ayla pencereden, sarı ışığın altında küçülen figürü izledi. Sabahki görüşmeyi düşündü. Yine heyecanlıydı. Ama ayağı artık yere vurmuyordu.",
+    "wordCount": 252,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Ayla neden yolculuk yapıyordu?",
+        "options": [
+          "Bir konsere katılmak için",
+          "Ailesini görmek için",
+          "Keman almak için",
+          "Bir iş görüşmesi için"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Adam kemandaki çatlağın izini neden bıraktırmış olabilir?",
+        "options": [
+          "Onarım parası yetmediği için",
+          "O gün öğrendiğini hatırlamak için",
+          "Kemanı bir müzeye satmak istediği için",
+          "Çatlak sesi güzelleştirdiği için"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Ayla'nın telefonunu kapatması neyi gösterir?",
+        "options": [
+          "Görüşmeye gitmekten vazgeçtiğini",
+          "Pilinin bittiğini",
+          "Kusursuz olma baskısını bıraktığını",
+          "Adamın sözlerine kızıp konuşmayı bitirdiğini"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Son cümle Ayla hakkında ne anlatıyor?",
+        "options": [
+          "Heyecanı sürse de sakinleştiğini",
+          "Trende uyuduğunu",
+          "Görüşmenin sonucunu önceden öğrendiğini",
+          "Ayağının incindiğini"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "slug": "oneri",
+    "version": 1,
+    "level": 3,
+    "region": null,
+    "title": "Sırada Ne Var?",
+    "text": "Bir video bitiyor, hemen ardından yenisi başlıyor. Bir şarkı dinliyorsunuz, uygulama \"Bunu da sevebilirsin\" diyor. Bu önerileri çoğunlukla bir insan seçmez. Arkalarında, davranışlarımızdan örüntü çıkaran öneri sistemleri vardır.\n\nTemel düşüncelerden biri oldukça basittir. Sizinle benzer seçimler yapan kişilerin beğendiği, ama sizin henüz görmediğiniz bir içerik, büyük olasılıkla ilginizi çeker. Sistem bir filmin neden güzel olduğunu bilmek zorunda değildir. Yalnızca hangi seçimlerin birlikte ortaya çıktığına bakması yetebilir. Başka yöntemler ise içeriğin türü, süresi ya da konusu gibi özelliklerini karşılaştırır.\n\nBurada gözden kaçan bir soru vardır: Sistem neyi başarı sayıyor? Ölçüt izleme süresiyse ekranda daha uzun tutan içerikler öne çıkar. Oysa uzun süre izlediğimiz her şeyden memnun kalmayız. Gece yarısı bitirdiğimiz bir dizi, sabah pişmanlık yaratabilir. Sistem tıklamayı ve süreyi kolayca ölçer; pişmanlığı ölçmesi ise çok daha zordur.\n\nİkinci mesele döngüdür. Öneriler seçimlerimizi, seçimlerimiz de sonraki önerileri biçimlendirir. Birkaç kez aynı türe tıklayan kişi, giderek daha çok o türle karşılaşabilir. Bu durumun insanları ne ölçüde dar bir çevreye kapattığı araştırmacılar arasında tartışmalıdır. Etkinin kişiye ve platforma göre değiştiğini gösteren çalışmalar var. Yine de karşımıza çıkan listenin dünyanın tamamı olmadığını unutmamak gerekir.\n\nÖneri sistemleri bütünüyle zararlı değildir. Milyonlarca kitap arasında elle arama yapmak olanaksızdır ve iyi bir öneri, hiç duymadığımız bir yazarı tanıtabilir. Mesele, direksiyonun kimde olduğudur.\n\nBunu korumanın küçük yolları vardır. Otomatik oynatmayı kapatmak, her bölümün sonunda yeniden karar vermeyi sağlar. Uygulamayı açmadan önce ne aradığını bilmek, akışa kapılmayı zorlaştırır. Arada bir arkadaşa ya da kütüphaneciye danışmak ise hiçbir sistemin tahmin etmediği kapıları açabilir. \"Sırada ne var?\" sorusunun yanıtını bazen kendimiz vermeliyiz.",
+    "wordCount": 250,
+    "words": {},
+    "ordering": [],
+    "questions": [
+      {
+        "prompt": "Metne göre öneri sistemi bir filmi nasıl önerebilir?",
+        "options": [
+          "Benzer seçimler yapan kişilere bakarak",
+          "Filmi izleyip beğenerek",
+          "Yönetmene danışarak",
+          "Her zaman en yeni ve en pahalı filmi seçerek"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "İzleme süresini ölçüt almanın sorunu nedir?",
+        "options": [
+          "Sürenin ölçülememesi",
+          "Kısa içeriklerin uygulamadan tamamen kaldırılması",
+          "Uzun izlemenin memnuniyet anlamına gelmemesi",
+          "Sistemin yavaşlaması"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Yazar insanların dar bir çevreye kapanması konusunda ne diyor?",
+        "options": [
+          "Kesin olarak kanıtlandığını",
+          "Hiç yaşanmadığını",
+          "Yalnızca küçük çocuklarda görüldüğünü",
+          "Etkinin boyutunun tartışmalı olduğunu"
+        ],
+        "answer": 3
+      },
+      {
+        "prompt": "Yazarın öneri sistemlerine tutumu nedir?",
+        "options": [
+          "Tamamen karşıdır",
+          "Yararlı bulur ama denetimin bizde kalmasını ister",
+          "Zaman kazanmak için her öneriye uyulmasını ister",
+          "Konuyu önemsiz bulur"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+]
